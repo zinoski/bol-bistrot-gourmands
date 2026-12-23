@@ -1,0 +1,52 @@
+/* BOL Bistrot Gourmand : table qui tourne, ticket imprimé, saut des ingrédients (les couleurs viennent de index.html) */
+
+/* ---------- table qui tourne (dès 900 px) */
+@media(max-width:899px),(orientation:landscape) and (max-height:500px){#fx-table{display:none}}
+#fx-table{background:var(--nuit)}
+.fx-tpin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--feuilles-g) 0 0/min(860px,46vw) no-repeat,linear-gradient(90deg,var(--nuit) 62%,#0000 62%),url(fx/carreaux.webp) 100% 0/768px}
+.fx-tcol{position:absolute;z-index:2;left:max(48px,calc(50vw - 620px));top:calc(50% + 32px);transform:translateY(-50%);width:min(430px,34vw)}
+.fx-count{display:flex;align-items:center;gap:12px;margin:0 0 12px;color:var(--doux)}
+.fx-swap{min-height:200px;transition:opacity .22s,transform .3s}.fx-swap.out{opacity:0;transform:translateY(10px)}
+.fx-tname{font-size:clamp(3rem,1rem + 3.6vw,4.5rem);margin:0 0 16px}
+.fx-tdesc{font-size:1.125rem;max-width:36ch;margin:0 0 16px}
+.fx-tnav{margin-top:24px;display:flex;gap:8px;align-items:center}
+.fx-arrow{width:48px;height:48px;border-radius:50%;border:2px solid var(--clair);background:transparent;font:400 1.25rem/1 var(--titre)}
+.fx-arrow:hover{background:var(--mousse)}.fx-arrow:disabled{opacity:.4;cursor:default}
+.fx-thint{display:flex;align-items:center;gap:8px;margin-top:32px;font-size:1rem;color:var(--doux)}
+.fx-tfoot{margin:8px 0 0;font-size:1rem;color:var(--doux)}
+.fx-disc{position:absolute;border-radius:50%;cursor:grab;touch-action:pan-y;width:min(128vh,70vw);aspect-ratio:1;right:calc(min(128vh,70vw)*-.22);top:calc(50% + 32px);transform:translateY(-50%)}
+.fx-disc.drag{cursor:grabbing}
+.fx-wood{position:absolute;inset:0;border-radius:50%;
+ background-size:100%;box-shadow:0 34px 60px var(--ombre-3)}
+.near .fx-wood{background-image:url(fx/table.webp)}
+.fx-wood{will-change:transform}.fx-disc::after{z-index:0;content:'';position:absolute;inset:0;border-radius:50%;pointer-events:none;background:radial-gradient(circle at 22% 18%,var(--lueur),#0000 58%),radial-gradient(circle at 80% 88%,var(--ombre-2),#0000 62%)}
+.fx-rot{z-index:1;position:absolute;inset:0;will-change:transform}
+.fx-plate{position:absolute;width:33%;aspect-ratio:1;margin:-16.5% 0 0 -16.5%;border-radius:50%;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.fx-plate img{width:100%;height:100%;display:block;border-radius:50%;box-shadow:3px 5px 5px var(--ombre-2),14px 24px 34px var(--ombre-3);user-select:none;-webkit-user-drag:none;pointer-events:none}
+
+/* ---------- ticket imprimé (grands écrans) */
+.fx-rcpt{position:fixed;z-index:3;top:88px;right:calc(max(32px,50vw - 620px) + 464px);width:210px;font-variant-numeric:tabular-nums;pointer-events:none;opacity:0;transition:opacity .3s;display:none}
+@media(min-width:1180px){.fx-rcpt{display:block}body.fx-rc #panel .ticket{display:none}}
+.fx-cmp .fx-rcpt{opacity:1}
+/* dip and finished bowl: the ticket moves into the panel so nothing covers the bowl */
+.fx-cmp .fx-rcpt.end{opacity:0}@media(min-width:1180px){body.fx-rc #panel:is(.done,[data-step=dip]) .ticket{display:block}body.fx-rc #panel[data-step=dip] .ticket ul{display:none}}
+.fx-slot{height:14px;border-radius:8px;background:var(--mousse);position:relative;z-index:2}
+.fx-paper{max-height:calc(62vh - 92px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;margin:-8px 8px 0;background:var(--clair);color:var(--encre);font:1rem/1.35 var(--texte);padding:16px 12px;
+ -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/12px 7px repeat-x,linear-gradient(#000 0 0) top/100% calc(100% - 7px) no-repeat;
+ mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/12px 7px repeat-x,linear-gradient(#000 0 0) top/100% calc(100% - 7px) no-repeat}
+.fx-paper h4{margin:0;text-align:center;font:400 1.125rem/1.1 var(--titre)}
+.fx-paper .c,.fx-paper .th,.fx-paper .k{font-size:0.875rem}.fx-paper .c,.fx-paper .th{text-align:center}
+.fx-paper hr{border:0;border-top:1.5px dashed var(--encre);margin:8px 0;width:100%}
+.fx-paper>*{flex:none}
+.fx-paper .l{display:flex;justify-content:space-between;gap:8px;overflow:hidden}
+.fx-paper .l.new{animation:fx-print .5s steps(6) both}
+@keyframes fx-print{from{max-height:0;opacity:.2}to{max-height:40px;opacity:1}}
+.fx-paper .k{margin-top:8px;color:var(--mousse)}.fx-paper .t{font-weight:600;font-size:1rem}
+/* liste */
+.liste{grid-column:1/-1;padding:1rem max(1rem,calc(50vw - 620px))}
+.liste summary{min-height:3rem;display:flex;align-items:center;cursor:pointer;width:fit-content;font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.liste summary::-webkit-details-marker{display:none}
+.liste dl{margin:0.5rem 0 1rem;display:grid;gap:1rem;max-width:65ch}
+.liste dt{font-weight:600}.liste dd{margin:4px 0 0;line-height:1.5}
+@media(min-width:900px) and (min-height:501px){.liste{padding-left:max(3rem,calc(50vw - 620px))}}
+/* fin liste */

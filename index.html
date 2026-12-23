@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BOL Bistrot Gourmand, bistrot à salades à Oran, Bir El Djir</title>
+<!-- seo -->
+<meta name="description" content="Compose ton bol de salade à Bir El Djir, Oran : bases, légumes, protéine, sauce et dip au choix, dès 750 DA. Frais, fait maison, sur place ou à emporter.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="BOL Bistrot Gourmand">
+<meta property="og:title" content="BOL Bistrot Gourmand, bistrot à salades à Oran, Bir El Djir">
+<meta property="og:description" content="Compose ton bol de salade à Bir El Djir, Oran : bases, légumes, protéine, sauce et dip au choix, dès 750 DA. Frais, fait maison, sur place ou à emporter.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "BOL Bistrot Gourmand", "alternateName": ["Bol salade gourmande", "BOL Bistrot"], "description": "Compose ton bol de salade à Bir El Djir, Oran : bases, légumes, protéine, sauce et dip au choix, dès 750 DA. Frais, fait maison, sur place ou à emporter.", "telephone": "+213553746285", "priceRange": "750 à 1 250 DA", "currenciesAccepted": "DZD", "servesCuisine": ["Salades", "Bols", "Cuisine maison"], "address": {"@type": "PostalAddress", "streetAddress": "Résidence Hasnaoui", "addressLocality": "Bir El Djir", "addressRegion": "Oran", "addressCountry": "DZ"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.706709, "longitude": -0.55524}, "hasMap": "https://maps.app.goo.gl/jnsATotnfBHyFzAp6", "sameAs": ["https://www.instagram.com/bol_bistrotasalade/"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "09:00", "closes": "20:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "00:00", "closes": "00:00"}], "hasMenu": {"@type": "Menu", "name": "Les bols", "hasMenuItem": [{"@type": "MenuItem", "name": "Bol Découverte", "description": "2 bases, 2 légumes, 1 protéine, 1 sauce et 1 dip au choix", "offers": {"@type": "Offer", "price": 750, "priceCurrency": "DZD"}}, {"@type": "MenuItem", "name": "Bol Savouré", "description": "2 bases, 3 légumes, 1 protéine, 1 sauce et 1 dip au choix", "offers": {"@type": "Offer", "price": 950, "priceCurrency": "DZD"}}, {"@type": "MenuItem", "name": "Bol Gourmand", "description": "2 bases, 4 légumes, 1 protéine, 1 sauce et 1 dip au choix", "offers": {"@type": "Offer", "price": 1250, "priceCurrency": "DZD"}}]}}</script>
+<!-- /seo -->
+<meta name="claude:search" content="Site vitrine d'un bistrot à salade à Oran, sur fond vert nuit avec feuillage, aplats rose et sable et carreaux du bistrot : accueil avec la photo d'un vrai bol et les trois formules, composeur où le visiteur remplit son bol étape par étape en 3D avec ticket de caisse, autres plats, adresse, horaires, visite 360 et photos du lieu.">
+<link rel="preload" as="image" href="fx/gourmand/bol.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/caprasimo.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/outfit.woff2" crossorigin>
+<style>
+@font-face{font-family:"Caprasimo";font-weight:400;font-display:swap;src:url(fonts/caprasimo.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-weight:400 600;font-display:swap;src:url(fonts/outfit.woff2) format("woff2")}
+@font-face{font-family:"Outfit secours";src:local("Arial"),local("Liberation Sans");size-adjust:97.3%;ascent-override:102.8%;descent-override:26.7%;line-gap-override:0%}
+@font-face{font-family:"Caprasimo secours";src:local("Times New Roman Bold"),local("TimesNewRomanPS-BoldMT"),local("Liberation Serif Bold");size-adjust:117.1%;ascent-override:78.4%;descent-override:19.5%;line-gap-override:0%}
+/* style A + C : nuit verte et feuillage, titres à empattements ; aplats rose, sable, menthe et carreaux du bistrot. Rouge = action */
+:root{--nuit:#0b241b;--foret:#14392c;--mousse:#205040;--clair:#f8efdd;--doux:#b5c8bc;--trait:#3b6754;
+ --vert:#0f4a38;--rose:#f4c6c1;--sable:#efd3a2;--menthe:#bfdccf;--encre:#11271d;--rouge:#d31d25;--ambre:#eea23a;--rouge-2:#b9161d;--halo:#3f8060b3;--reflet:#f8efdd2e;--lueur:#fff0d63d;--ombre-1:#04120c26;--ombre-2:#04120c78;--ombre-3:#04120cd0;
+ --feuilles-g:url(fx/feuilles-g.webp);--feuilles-d:url(fx/feuilles-d.webp);
+ --leve:0 4px 6px var(--ombre-2);--pose:0 10px 24px var(--ombre-2);--haut:0 15px 35px var(--ombre-3);
+ --titre:"Caprasimo","Caprasimo secours",Georgia,serif;--texte:Outfit,"Outfit secours",system-ui,sans-serif;--carreau:576px;--head:64px;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:var(--head);overflow-x:clip}
+body{margin:0;background:var(--nuit);color:var(--clair);font:1rem/1.5 var(--texte);overflow-x:clip}
+h1,h2,h3{font-family:var(--titre);font-weight:400;line-height:1.1;letter-spacing:-.01em;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ambre);outline-offset:3px}h2:focus{outline:0}
+.tiles{background:url(fx/carreaux.webp) 0 0/var(--carreau)}
+.btn{min-height:48px;padding:0 24px;border-radius:99px;border:2px solid transparent;font-weight:600;font-size:1rem;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;text-align:center;line-height:1.2;min-width:fit-content;transition:background-color .15s,transform .15s}
+.btn:active{transform:scale(.97)}
+.go{background:var(--rouge);color:var(--clair)}.go:hover{background:var(--rouge-2)}
+.go:disabled{background:var(--trait);color:var(--doux);cursor:not-allowed}
+.line{border-color:currentColor;background:transparent}
+.hbtn{display:flex;flex-wrap:wrap;gap:12px}
+
+.logo{color:var(--clair)}
+header{position:fixed;inset:0 0 auto;z-index:8;height:var(--head);display:flex;align-items:center;padding:0 16px;background:var(--nuit)}
+.logo{display:flex;align-items:flex-end;gap:4px;text-decoration:none}.lg{width:58px;height:auto}
+.co{font:400 1.25rem/1 var(--titre);color:var(--doux);padding-bottom:4px}
+header nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+header nav a:not(.btn){font-weight:400;text-decoration:none;padding:12px 12px;border-radius:99px}header nav a:not(.btn):hover{background:var(--mousse)}
+.hgo{display:none;min-height:44px;margin-left:12px}
+
+/* accueil : le bol posé sur les carreaux, puis les trois formules */
+#hero{padding-top:var(--head);background:var(--feuilles-g) 0 var(--head)/min(860px,46vw) no-repeat;display:grid;grid-template-columns:minmax(0,1fr)}
+.htxt{padding:24px 16px 24px;display:grid;gap:16px;align-content:center}
+.htxt h1{font-size:clamp(2.25rem,.25rem + 10.5vw,3.75rem)}
+.fcards span,.form span{text-wrap:balance}.philo{color:var(--doux);max-width:44ch}
+.htxt .btn{flex:1}
+.hwall{position:relative;display:grid;place-items:center;padding:32px 16px 32px;overflow:hidden;--carreau:432px;
+ background:linear-gradient(var(--rose) 0 0) 0 0/58% 46.5% no-repeat,url(fx/gourmand/bois.webp) 100% calc(100% + 1px)/auto 54% no-repeat,linear-gradient(var(--vert) 0 0) 0 calc(100% + 1px)/42.2% 54% no-repeat,url(fx/carreaux.webp) 100% 0/var(--carreau)}
+.hwall .bol{position:relative;width:min(100%,460px);height:auto;border-radius:50%;box-shadow:var(--haut);animation:pose .7s cubic-bezier(.2,.9,.3,1) both}
+.side{position:absolute;width:44%;height:auto;border-radius:50%;box-shadow:var(--pose);animation:glisse .8s .15s cubic-bezier(.2,.9,.3,1) both}
+.s1{right:-15%;top:-9%;--de:60%,-30%}.s2{left:-17%;bottom:-12%;--de:-60%,30%}.s3{right:-17%;bottom:-13%;--de:60%,30%}
+@keyframes pose{from{transform:scale(1.08);opacity:0}}@keyframes glisse{from{transform:translate(var(--de));opacity:0}}
+.fcards{display:grid;background:var(--foret)}
+.fcards button{border:0;text-align:left;display:flex;flex-wrap:wrap;justify-content:space-between;align-content:flex-start;gap:4px 16px;align-items:baseline;padding:16px 16px;background:none;box-shadow:inset 0 1px var(--trait);transition:background-color .15s}
+.fcards b,.fcards em{font:400 1.5rem/1.1 var(--titre)}.fcards em{color:var(--sable)}.fcards span{flex:0 0 100%;font-size:1rem;color:var(--doux)}
+.fcards button:hover{background:var(--mousse)}
+.fcards button:hover b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}.fcards button:focus-visible{outline-offset:-5px}
+@media(min-width:900px) and (min-height:501px){
+ .hgo{display:inline-flex}header{padding:0 max(48px,calc(50vw - 620px))}
+ #hero{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);grid-template-rows:1fr auto;min-height:min(100svh,900px)}
+ .htxt{padding:32px 48px 32px max(48px,calc(50vw - 620px));gap:24px}.htxt h1{font-size:clamp(3.75rem,1rem + 4.8vw,5.25rem)}.philo{font-size:1.25rem}.htxt .btn{flex:none}
+ .hwall{padding:32px;--carreau:768px}.hwall .bol{width:min(92%,640px,calc(100svh - 236px))}.side{width:38%}
+ .fcards{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr))}.fcards button{padding:24px clamp(16px,12.5vw - 112px,48px) 24px 48px}.fcards{padding:0 max(0px,calc(50vw - 668px))}.fcards b,.fcards em{font-size:clamp(1.5rem,.25rem + 2vw,1.875rem)}.fcards button+button{box-shadow:inset 1px 1px var(--trait)}}
+
+/* mosaïque gourmande : les carreaux du mur deviennent des ingrédients en gros plan */
+#envie{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;background:var(--nuit)}
+#envie figure,.edit{margin:0;position:relative;border-radius:12px;overflow:hidden}
+#envie figure{aspect-ratio:1;background:var(--foret)}#envie .big{grid-area:span 2/span 2}
+#envie img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+#envie figcaption{position:absolute;inset:auto 0 0;padding:32px 12px 8px;background:linear-gradient(transparent,var(--ombre-3) 40%);text-wrap:balance;font-weight:600;font-size:1rem;line-height:1.15}
+#envie figure a{position:absolute;inset:0;border-radius:12px}#envie figure:has(a:active){transform:scale(.96)}#envie figure{transition:transform .15s}
+#envie .big figcaption{font-size:1rem;padding:48px 16px 12px}
+.edit{grid-column:1/-1;background:var(--rose);color:var(--encre);padding:24px 16px 24px;display:grid;gap:12px;align-content:center;justify-items:start}
+.edit h2{font-size:2.25rem}@media(min-width:600px){#envie .ptt{display:none}}
+@media(min-width:900px) and (min-height:501px){#envie{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;padding:8px}.edit{grid-area:span 2/span 2;padding:32px 32px;gap:16px}.edit h2{font-size:clamp(2.25rem,.5rem + 3.2vw,3rem)}.edit p{font-size:1.125rem}#envie figcaption{font-size:1rem;padding:48px 16px 12px}#envie .big figcaption{font-size:1.125rem;padding:64px 24px 16px}}
+@media(min-width:600px) and (max-width:899px),(min-width:600px) and (orientation:landscape) and (max-height:500px){#envie{grid-template-columns:repeat(5,minmax(0,1fr))}#envie .edit{grid-area:span 2/span 3}}
+
+/* composeur */
+#compose{height:max(100vh,640px);height:max(100svh,640px);position:relative;scroll-margin-top:calc(var(--head)*-1);background:radial-gradient(120vw 100vw at 50% 26%,var(--halo),transparent 70%),var(--feuilles-g) 0 0/min(860px,70vw) no-repeat,var(--nuit)}
+.cwrap{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:0 12px 12px;pointer-events:none;overflow:hidden}
+.cwall{position:absolute;inset:auto 0 0;height:calc(var(--ph,300px) + 34px);--carreau:432px}
+#c{position:absolute;inset:0;width:100%;height:100%;display:none}
+body.has3d #c{display:block;animation:c3d .35s ease-out}@keyframes c3d{from{opacity:0}}.pbowl{transition:opacity .35s,visibility 0s .35s}body.has3d .pbowl{opacity:0;visibility:hidden}
+.panel{position:relative;z-index:1;pointer-events:auto;background:var(--foret);border-radius:24px;box-shadow:var(--pose);padding:16px;width:100%;display:flex;flex-direction:column}
+.pbowl{position:absolute;aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}
+.pbowl>img,.pbowl .pf img,.pbowl svg{position:absolute}
+.pbowl>img{inset:0;width:100%;height:100%;filter:drop-shadow(0 20px 20px var(--ombre-2))}
+.pbowl .pf{position:absolute;inset:0}
+.pbowl .pf img{transform:translate(-50%,-50%);aspect-ratio:1;filter:drop-shadow(0 4px 5px var(--ombre-2))}
+.pbowl .pf img.in{animation:pdrop .6s cubic-bezier(.3,1.4,.5,1)}
+@keyframes pdrop{from{transform:translate(-50%,-160%) scale(1.15);opacity:0}}
+.pbowl svg{inset:0;width:100%;height:100%}
+.pbowl svg path{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 .4px .4px var(--ombre-2))}
+.pbowl svg path.in{stroke-dasharray:400;animation:pdraw .9s ease-out}
+@keyframes pdraw{from{stroke-dashoffset:400}}
+.pbowl .pdip{position:absolute;left:96%;top:86%;width:30%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:var(--clair);box-shadow:var(--leve),inset 0 0 0 4px var(--clair);overflow:hidden}
+.pbowl .pdip img{position:static;width:112%;height:112%;margin:-6%;transform:none;object-fit:cover}
+.steps{order:-1;display:flex;gap:4px;margin-bottom:12px}
+.steps button{flex:1 1 auto;min-width:44px;border:0;background:none;min-height:48px;padding:8px 0 8px;font-weight:400;font-size:0.875rem;line-height:1.2;color:var(--doux);text-align:center}
+.steps i{display:block;height:6px;border-radius:99px;background:var(--trait);margin-bottom:8px}
+.steps .on i{background:var(--menthe)}.steps .on{color:var(--clair)}.steps [aria-current] i{background:var(--ambre)}.steps [aria-current]{font-weight:600;color:var(--clair)}
+.steps button:disabled{cursor:default}
+@media(max-width:21.9em){.steps button:not([aria-current]){color:transparent}}
+.ptop{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.panel h2{font-size:1.5rem}
+.count{flex:none;font-weight:600;color:var(--encre);background:var(--menthe);border-radius:99px;padding:4px 12px;font-size:1rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+.count.hop{animation:hop .4s}@keyframes hop{30%{transform:scale(1.25);background:var(--ambre)}}
+.panel.done .mini{max-width:60ch}.note{font-size:1rem;color:var(--doux)}
+.chips{gap:8px;margin-top:8px}
+.chip{display:grid;justify-items:center;align-content:start;gap:8px;padding:8px 0;border-radius:12px;border:0;background:var(--mousse);font-weight:400;font-size:1rem;line-height:1.15;text-align:center;overflow-wrap:anywhere;transition:transform .15s,background-color .15s}
+.chip img,.sw{width:74px;height:74px;border-radius:50%;object-fit:cover;background:var(--clair);box-shadow:0 0 0 2px var(--clair),0 0 0 3.5px var(--encre)}
+.sw.sans{background:none;box-shadow:inset 0 0 0 2px currentColor;opacity:.55}
+.chip:hover{background:var(--trait)}.chip:active{transform:scale(.95)}
+.chip.on{background:var(--rose);color:var(--encre)}
+.forms{display:grid;gap:8px;margin-top:12px}
+.form{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px 16px;border-radius:12px;border:2px solid transparent;background:var(--mousse);text-align:left}
+.form:hover{border-color:var(--trait)}.form.on{border-color:var(--rose);background:var(--rose);color:var(--encre)}
+.form b,.form em{font:400 1.25rem/1.15 var(--titre)}.form span{grid-column:1/-1;font-size:1rem;line-height:1.3;color:var(--doux)}.form.on span{color:var(--encre)}
+.ticket{margin-top:12px;font-size:1rem}
+.ticket ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.ticket li{display:flex;gap:8px}.ticket li b{width:80px;flex:none;font-weight:400;color:var(--doux)}
+.ticket li.todo span{color:var(--doux)}
+.ticket li.new{animation:flash 1s}@keyframes flash{from{background:var(--mousse)}}
+.ticket .mini{color:var(--doux);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.total{display:flex;justify-content:space-between;font:400 1.25rem var(--titre);margin-top:16px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.nav .btn{flex:1}
+.panel .btn{font-size:1rem;padding:0 16px}
+.back{background:var(--mousse)}.back:hover{background:var(--trait)}.lien{background:none;color:var(--doux);font-weight:400;text-decoration:underline;text-decoration-color:var(--trait);text-decoration-thickness:2px;text-underline-offset:4px}.lien:hover{color:var(--clair);text-decoration-color:currentColor}.nav .back[data-a=back]{flex:none}
+.ex{display:flex;gap:12px;align-items:center;margin:12px 0 0}.ex img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}.ex figcaption{font-size:1rem;line-height:1.3;color:var(--doux)}
+@media(max-width:899px),(orientation:landscape) and (max-height:500px){
+ .chips{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin:8px -16px 0;padding:4px 16px 8px;scroll-padding:16px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+ .chip{flex:0 0 6.5rem;scroll-snap-align:start}
+ .panel .note,.ticket ul{display:none}
+ .ticket{display:flex;align-items:baseline;gap:12px}.ticket .mini{flex:1}.total{margin:0;gap:8px;white-space:nowrap}
+ .panel.done .ticket{display:block}.panel.done .ticket ul{display:grid}.panel.done .mini{display:none}.panel.done .note{display:block}}
+@media(min-width:900px) and (min-height:501px){
+ .cwrap{flex-direction:row;justify-content:flex-end;align-items:center;padding:calc(var(--head) + 24px) max(32px,calc(50vw - 620px)) 24px}
+ #compose{background:radial-gradient(760px 640px at 26% 53%,var(--halo),transparent 70%),var(--feuilles-g) 0 0/min(860px,70vw) no-repeat,var(--nuit)}
+ .cwall{inset:0 0 0 auto;width:calc(max(32px,50vw - 620px) + 250px);height:auto;--carreau:768px}
+ .panel{width:440px;max-height:100%;padding:24px}.panel h2{font-size:1.875rem}
+ .chip{font-size:0.875rem}.chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;overflow-y:auto;margin:12px -8px 0;padding:4px 8px 8px;scrollbar-width:thin}
+ .panel.done{overflow-y:auto}.ticket .mini{display:none}}
+@keyframes fly{to{transform:translate(var(--x),var(--y)) scale(.2);opacity:0}}
+#toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,160px);background:var(--clair);color:var(--encre);padding:12px 16px;border-radius:12px;font-weight:400;transition:transform .3s,visibility .3s;visibility:hidden;z-index:9;box-shadow:var(--pose);max-width:90vw}
+#toast.on{visibility:visible;transform:translate(-50%,0)}
+.app[data-view=compose] #toast{top:64px;bottom:auto;width:max-content;transform:translate(-50%,-160px)}.app[data-view=compose] #toast.on{transform:translate(-50%,0)}
+
+/* plats : un aplat par plat sur téléphone, table qui tourne (extras.js) dès 900 px */
+#plats{padding:48px 0 48px}.phead{padding:0 16px;display:grid;gap:12px}.phead h2,.come h2{font-size:2.25rem}.small{font-size:1rem;color:var(--doux);margin-top:16px}
+.car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 16px 4px;scroll-padding:16px;scrollbar-width:none}.car::-webkit-scrollbar{display:none}
+.car article{flex:0 0 84%;scroll-snap-align:start;border-radius:24px;padding:24px 24px 24px;background:var(--rose);color:var(--encre)}
+.car article:nth-child(4n+2){background:var(--sable)}.car article:nth-child(4n+3){background:var(--menthe)}.car article:nth-child(4n){background:var(--vert);color:var(--clair)}
+.car img{width:100%;aspect-ratio:1;display:block;filter:drop-shadow(0 14px 12px var(--ombre-2))}.car .full{padding-top:0}.car article:not(.full) img{width:112%;max-width:none;margin:0 -6%}.car .full img{width:calc(100% + 48px);margin:0 -24px;aspect-ratio:1;object-fit:cover;filter:none}.car article{overflow:hidden}.car h3{font-size:1.5rem;margin:16px 0 8px}
+@media(min-width:600px){.car article{flex-basis:44%}}
+@media(min-width:900px) and (min-height:501px){#plats{display:none}}
+
+/* le lieu : mosaïque d'aplats et de photos, bord à bord */
+.strip{height:72px;--carreau:432px}
+#infos{display:grid;grid-template-columns:minmax(0,1fr)}
+.come{background:var(--foret);color:var(--clair);padding:48px 16px;display:grid;gap:24px;align-content:center}
+.hours{font-size:1.125rem}.hours b{display:block;margin-bottom:4px;font:400 1.5rem/1.1 var(--titre)}.come .btn{flex:1}.come .line:hover{background:var(--reflet)}
+.tour{position:relative;display:block;min-height:340px;color:var(--clair);text-decoration:none}
+.tour img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tour span{position:absolute;inset:auto 0 0;padding:96px 16px 24px;background:linear-gradient(transparent,var(--ombre-3) 65%);display:grid;gap:16px;justify-items:start}
+.tour b{font:400 1.875rem/1.1 var(--titre)}.tour i{font-style:normal;background:var(--clair);color:var(--encre)}.tour:hover i{background:var(--sable)}
+.facts{margin:0;background:var(--rose);color:var(--encre);padding:32px 16px;display:grid;gap:16px;align-content:center}
+.facts dt{font:400 1.25rem/1.2 var(--titre)}.facts dd{margin:0;overflow-wrap:anywhere}.facts a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.ph{display:block;width:100%;height:260px;object-fit:cover}
+@media(min-width:900px) and (min-height:501px){
+ #infos{grid-template-columns:repeat(12,minmax(0,1fr))}.strip{height:96px;--carreau:576px}
+ .come h2{font-size:3rem}.come{grid-column:span 5;padding:64px 48px 64px max(48px,calc(50vw - 620px));gap:32px}.come .btn{flex:none}.hours b{font-size:1.875rem}
+ .tour{grid-column:span 7;min-height:520px}.tour span{padding:128px 48px 32px}.tour b{font-size:2.25rem}
+ .facts{grid-column:span 4;padding:48px 32px 48px max(48px,calc(50vw - 620px))}.ph{grid-column:span 4;height:100%;min-height:330px}}
+/* galerie du lieu */
+.gal{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;background:var(--nuit)}
+.gal h2{grid-column:1/-1;padding:32px 12px 12px;font-size:2.25rem}
+.gal figure{margin:0;position:relative;overflow:hidden;border-radius:12px;aspect-ratio:1;background:var(--foret)}.gal .l{grid-column:1/-1;aspect-ratio:3/2}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;inset:auto 0 0;padding:48px 16px 12px;background:linear-gradient(transparent,var(--ombre-3) 65%);font-weight:600;line-height:1.2}
+@media(min-width:900px) and (min-height:501px){.gal{grid-template-columns:repeat(12,minmax(0,1fr));gap:8px;padding:8px}.gal h2{padding:48px 40px 24px max(40px,calc(50vw - 628px));font-size:3rem}
+ .gal figure,.gal .l{grid-column:span 4;aspect-ratio:1}.gal .l{grid-column:span 6;aspect-ratio:3/2}.gal figcaption{padding:64px 24px 16px;font-size:1.125rem}}
+footer{background:var(--nuit);padding:24px 16px 96px;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;font-size:1rem;color:var(--doux)}
+@media(min-width:900px) and (min-height:501px){footer{padding:24px max(48px,calc(50vw - 620px))}}
+
+#mbar,.cbar{display:none}
+#now{display:block;margin-top:8px;font-weight:600}
+
+/* ---------- version téléphone : une appli, un écran par rubrique (body.app, posé par le script sous 900 px).
+   Sans script, la page reste une page normale qui défile. */
+html:has(.app){overscroll-behavior-y:none}
+.app{--tab:64px;overscroll-behavior-y:none}
+.app #hero,.app #envie,.app #compose,.app #plats,.app #infos,.app .strip,.app footer{display:none}
+.app[data-view=home] :is(#hero,#envie){display:grid}.app[data-view=compose] #compose{display:block}.app[data-view=plats] #plats{display:flex}.app[data-view=infos] #infos{display:grid}
+.app[data-view] :is(#hero,#plats,#infos){animation:vue .15s}@keyframes vue{from{opacity:0}}
+.app header nav{display:none}.app header{justify-content:center;--head:58px;height:58px}
+.app #mbar{position:fixed;z-index:7;inset:auto 0 0;height:var(--tab);display:flex;gap:4px;padding:8px 8px;background:var(--nuit);box-shadow:0 -4px 16px var(--ombre-1)}
+.app #mbar a{flex:1;display:grid;place-items:center;border-radius:99px;color:var(--doux);font-size:min(1rem,5vw);text-decoration:none}
+.app #mbar a:active{background:var(--mousse)}.app #mbar [aria-current]{background:var(--mousse);color:var(--clair);font-weight:600}
+/* accueil : tout tient dans l'écran, le bouton sous le pouce */
+@media(max-width:599px){#envie figure:nth-of-type(-n+2),#envie figure:nth-of-type(4){order:-1}}
+.app #envie{padding-bottom:calc(var(--tab) + 8px)}
+.app #hero{min-height:max(100svh - var(--tab) - 46px,470px);padding:58px 0 0;grid-template-rows:minmax(180px,1fr) auto}
+.app .hwall{order:-1;padding:0;overflow:hidden;container-type:size}
+.app .hwall .bol{width:min(94cqw,97cqh);max-width:none}.app .side{width:min(40cqw,80cqh)}
+.app .fcards{display:none}
+.app .htxt{background:var(--feuilles-d) 100% 0/190px no-repeat;padding:24px 16px 16px;gap:12px}.app .htxt h1{font-size:clamp(1.875rem,.25rem + 9.55vw,3.5rem)}.app .philo{font-size:1rem;line-height:1.4}
+.app .htxt .btn{min-height:56px;font-size:1.125rem;padding:0 8px}.app .htxt .go{flex:1.7}
+/* composeur : plein écran, sans menu ; la fiche d'ingrédients monte du bas */
+.app[data-view=compose] :is(header,#mbar){display:none}
+.app #compose{height:max(100svh,520px)}
+.app .cbar{position:absolute;z-index:2;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:12px 12px;pointer-events:auto}
+.app .cbar>*{min-height:44px;display:grid;place-items:center;padding:0 16px;border-radius:99px;background:var(--foret);font-weight:600;text-decoration:none}
+.app .cbar span:empty{display:none}.app .cbar span{font:400 1.125rem var(--titre)}
+.app .cwrap{padding:0}.app .panel{max-height:calc(100% - 68px);overflow-y:auto;scrollbar-width:none;border-radius:24px 24px 0 0;padding:16px 16px 12px}
+.app .panel .btn{min-height:48px;font-size:1rem}.app .panel h2{font-size:1.5rem}
+.app .form{padding:12px 12px}.app .form b,.app .form em{font-size:1.5rem}
+.app .panel:not(.done) .ticket,.app .ex{display:none}
+.app .panel[data-step=form] .nav{display:none}
+@media(min-height:700px){.app .chips.many{display:grid;grid-auto-flow:column;grid-template-rows:auto auto;grid-auto-columns:6.5rem}.app .chips.many .chip{padding:8px 4px 8px;gap:4px}.app .chips.many :is(img,.sw){width:64px;height:64px}}
+.panel .nav .lien{flex:none;padding:0 4px}.nav:has(.lien){justify-content:space-between}.app .panel.done .total{margin-top:12px}
+.app .panel.done :is(.steps,.ticket ul){display:none}.app .panel.done .note{margin:4px 0 0}.app .panel.done .mini b{display:block;font:400 1.25rem/1.3 var(--titre);margin-bottom:4px}.app .panel.done .mini{display:block;margin-top:8px;white-space:normal;font-size:1rem;line-height:1.35;color:var(--clair)}
+@media(max-height:680px){.app .panel.done .note{display:none}.app .panel.done .btn{min-height:48px}}
+/* plats : une grande carte à balayer */
+.app #plats{height:max(100svh,540px);padding:58px 0 var(--tab);flex-direction:column}
+.app #plats .phead{padding-top:12px}.app #plats .phead p,.app #plats .small{display:none}.app .phead h2{font-size:2.25rem}
+.app .car{flex:1;padding:16px 16px}
+.app .car article{flex-basis:86%;display:flex;flex-direction:column;padding:16px 24px 24px}
+.app .car img{flex:1;min-height:0;aspect-ratio:auto;object-fit:contain}.app .car .full{padding-top:0}.app .car .full img{width:calc(100% + 48px);object-fit:cover}.app .car h3{margin-top:16px}.car .btn{margin-top:12px;min-height:48px}
+/* infos */
+.app #infos{padding:58px 0 var(--tab)}.app .come{padding:32px 16px 24px;gap:16px}.app .come h2{font-size:2.25rem}.app .come .btn{min-height:56px;font-size:1.125rem}
+@media(min-width:600px) and (max-width:899px),(min-width:600px) and (orientation:landscape) and (max-height:500px){.app .car article{flex-basis:46%}}
+/* téléphone couché : le bol à gauche, les choix à droite */
+@media(orientation:landscape) and (max-height:500px){
+ .app{--tab:64px}
+ .app #hero{min-height:calc(100svh - var(--tab));grid-template:minmax(0,1fr)/minmax(0,1fr) minmax(0,1.1fr)}.app .hwall{order:0}.app .htxt{align-content:center;gap:12px;padding:12px 24px 12px 16px}.app .htxt h1{font-size:2.25rem}.app .htxt .btn{min-width:0;min-height:48px;font-size:1rem;padding:0 8px}
+ .app #compose{height:100svh}.app .cwrap{flex-direction:row;justify-content:flex-end;align-items:stretch}.app .cwall{inset:0 0 0 auto;width:calc(var(--pw) + 40px);height:auto}
+ .app{--pw:max(52vw,368px)}.app .panel{width:var(--pw);height:100%;max-height:none;border-radius:24px 0 0 24px;padding:8px 16px 12px;display:flex;flex-direction:column;overflow-y:auto}.app .panel .nav{margin-top:auto;padding-top:8px}.app .panel .nav+.nav{margin-top:0}.app .panel .btn{min-height:48px}
+ .app .panel .ptop{flex:none}.app .panel h2{font-size:1.5rem}.app .forms{gap:8px;margin-top:8px}.app .form{padding:8px 16px}.app .form b,.app .form em{font-size:1.125rem}.app .chips{flex:none}
+ .app .cbar{right:var(--pw)}
+ .app .come{padding-top:16px;padding-bottom:16px}
+ .app #plats{height:100svh;padding-top:0}.app[data-view=plats] header{display:none}.app .phead h2{font-size:1.5rem}.app .car{padding:8px 16px}.app .car article{flex:0 0 min(560px,78%);flex-direction:row;flex-wrap:wrap;align-content:center;gap:0 16px;padding:12px}
+ .app .car article{display:grid;grid-template:1fr auto auto auto 1fr/42% minmax(0,1fr)}.app .car img,.app .car .full img{grid-area:1/1/-1/2;width:100%;height:100%;margin:0;border-radius:12px}.app .car article>:is(h3,p,a){grid-column:2}.app .car h3{grid-row:2;margin:0 0 4px}.app .car p{grid-row:3}.app .car .btn{grid-row:4}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* carte */
+#carte{background:var(--sable);color:var(--encre);padding:32px 16px 48px}
+.ctop{display:grid;gap:12px;margin-bottom:16px}.ctop h2{font-size:2.25rem}.ctop p{max-width:60ch;margin:0}
+.fam details{border-top:1px solid var(--encre)}
+.fam summary{display:flex;align-items:center;gap:12px;min-height:72px;cursor:pointer;list-style:none}.fam summary::-webkit-details-marker{display:none}
+.fam summary img{width:56px;height:56px;border-radius:12px;object-fit:cover}.fam h3{font-size:1.25rem;margin:0;flex:1}.fam summary::after{content:"+";font:600 1.5rem/1 var(--texte)}.fam [open]>summary::after{content:"\2212"}
+.fam p{margin:4px 0 16px}.fam ul{list-style:none;margin:0;padding:4px 0 32px;display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:24px 12px}
+.fam li{display:grid;align-content:start;gap:4px;line-height:1.3;overflow-wrap:anywhere}.fam li img{width:100%;height:auto;aspect-ratio:1;border-radius:12px;object-fit:cover;margin-bottom:4px}.fam .solo{grid-column:1/-1}
+.fam small{display:block;font-size:.875rem;line-height:1.35;opacity:.85;margin-top:4px}.fam b{font-weight:600;font-variant-numeric:tabular-nums}
+.fnav{display:none}
+@media(min-width:900px) and (min-height:501px){#carte{padding:64px max(48px,calc(50vw - 620px))}.ctop{margin-bottom:32px}.ctop h2{font-size:3rem}
+ .fbody:has(.fnav button){display:grid;grid-template-columns:288px minmax(0,1fr);gap:48px;align-items:start}.fnav{display:grid;position:sticky;top:calc(var(--head) + 16px)}
+ .fnav button{min-height:48px;padding:8px 16px;border:0;border-radius:12px;background:none;text-align:left;font:400 1.125rem/1.2 var(--titre)}.fnav button:hover{background:var(--clair)}.fnav [aria-pressed=true],.fnav [aria-pressed=true]:hover{background:var(--encre);color:var(--clair)}
+ .fam details{border:0}.fbody:has(.fnav button) summary{display:none}.fam ul{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 24px;padding-bottom:0}}
+.app #carte{display:none}.app[data-view=plats] #carte{display:block;padding-bottom:calc(var(--tab) + 32px)}
+@media(orientation:portrait){.app #plats{height:max(100svh - var(--tab) - 72px,480px);padding-bottom:0}}
+.ap{background:url(img/apercus.webp) 0 0/1100% 1000%}
+button,a,summary,label,.panel,#mbar{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}.facts a{-webkit-user-select:auto;user-select:auto;-webkit-touch-callout:default}
+/* fin carte */
+</style>
+<link rel="stylesheet" href="extras.css">
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js","three/addons/":"./lib/addons/"}}</script>
+<noscript><style>#compose{height:auto}#compose .cwrap{height:auto;min-height:0;padding:40px 16px}#compose .panel{padding:24px}#c,.cbar,#pbowl{display:none}</style></noscript>
+</head>
+<body>
+<script>// phones: pick the screen before anything is drawn, so the hidden ones load nothing
+if(matchMedia('(max-width:899px),(orientation:landscape) and (max-height:500px)').matches){document.body.classList.add('app');document.body.dataset.view=({compose:1,plats:1,infos:1})[location.hash.slice(1)]?location.hash.slice(1):'home'}</script>
+<header>
+  <a class="logo" href="#top" aria-label="BOL Bistrot Gourmand, accueil"><svg class="lg" viewBox="0 0 120 100" aria-hidden="true"><g fill="none" stroke-linecap="round"><path d="M66 6L58 28" stroke="#e2232a" stroke-width="7"/><path d="M44 34a16 14 0 0 0 32 0" stroke="#eea23a" stroke-width="7"/><path d="M42 54a18 15 0 0 0 36 0" stroke="#9aae5c" stroke-width="7"/><path d="M44 74a16 14 0 0 0 32 0" stroke="#5f8f55" stroke-width="7"/><g stroke="currentColor" stroke-width="8"><path d="M18 40V94"/><circle cx="29" cy="80" r="11"/><path d="M98 54V94"/></g></g></svg><span class="co">Bistrot Gourmand</span></a>
+  <nav><a href="#plats" class="np">Nos plats</a><a href="#carte">La carte</a><a href="#infos">Nous trouver</a><a href="#compose" class="btn line hgo">Composer mon bol</a></nav>
+</header>
+
+<main id="top">
+  <section id="hero">
+    <div class="htxt">
+      <h1>À vous d’en faire tout un bol</h1>
+      <p class="philo">Chez BOL, on mange selon ses envies, pas selon les interdits. Frais, de saison et fait maison. Le bol à partir de 750&nbsp;DA.</p>
+      <div class="hbtn"><a class="btn go" href="#compose">Composer mon bol</a><a class="btn line" href="https://www.google.com/maps/dir/?api=1&amp;destination=35.706709,-0.5552404">Itinéraire</a></div>
+    </div>
+    <div class="hwall"><img class="side s1" src="fx/gourmand/b-tomate.webp" width="440" height="410" alt=""><img class="side s2" src="fx/gourmand/b-olive.webp" width="440" height="412" alt=""><img class="side s3" src="fx/gourmand/b-falafel.webp" width="440" height="415" alt=""><img class="bol" src="fx/gourmand/bol.webp" width="778" height="758" alt="Un bol de BOL Bistrot Gourmand : riz, carottes rôties, oignons caramélisés, thon, houmous de betterave, haricots verts, chou rouge et poulet" fetchpriority="high"></div>
+    <div class="fcards" role="group" aria-label="Les formules">
+      <button data-pick="dec"><b>Découverte</b><em>750 DA</em><span>2 bases, 2 légumes, 1 protéine, sauce et dip</span></button>
+      <button data-pick="sav"><b>Savouré</b><em>950 DA</em><span>2 bases, 3 légumes, 1 protéine, sauce et dip</span></button>
+      <button data-pick="gou"><b>Gourmand</b><em>1&nbsp;250 DA</em><span>2 bases, 4 légumes, 1 protéine, sauce et dip</span></button>
+    </div>
+  </section>
+
+  <section id="envie" aria-label="Au comptoir">
+    <div class="edit"><h2>Commence par un ingrédient</h2><p>Touche une photo et l’ingrédient va dans ton bol. Tu as le choix entre 8 bases, 25 légumes, 8 protéines, 13 sauces et 5 dips.</p></div>
+    <figure><img src="fx/gourmand/t-tomate.webp" width="460" height="460" alt="" loading="lazy" decoding="async"><figcaption>Tomate</figcaption><a href="#compose" data-add="veg:tomate" aria-label="Mettre dans mon bol : Tomate"></a></figure><figure><img src="fx/gourmand/t-falafel.webp" width="460" height="460" alt="" loading="lazy" decoding="async"><figcaption>Falafels</figcaption><a href="#compose" data-add="prot:falafel" aria-label="Mettre dans mon bol : Falafels"></a></figure><figure class="big a"><img src="fx/gourmand/assiette-pres.webp" width="605" height="854" alt="" loading="lazy" decoding="async"><figcaption>Aubergine gratinée, riz aux petits pois</figcaption><a href="#plats" aria-label="Voir nos plats"></a></figure><figure><img src="fx/gourmand/t-poivron.webp" width="460" height="460" alt="" loading="lazy" decoding="async"><figcaption>Poivron</figcaption><a href="#compose" data-add="veg:poivron" aria-label="Mettre dans mon bol : Poivron"></a></figure><figure><img src="fx/gourmand/t-betterave.webp" width="460" height="460" alt="" loading="lazy" decoding="async"><figcaption>Betterave cuite</figcaption><a href="#compose" data-add="veg:betterave" aria-label="Mettre dans mon bol : Betterave cuite"></a></figure>
+    <figure><img src="fx/gourmand/t-olive.webp" width="460" height="460" alt="" loading="lazy" decoding="async"><figcaption>Olives</figcaption><a href="#compose" data-add="veg:olive" aria-label="Mettre dans mon bol : Olives"></a></figure><figure><img src="fx/gourmand/t-houmous.webp" width="460" height="460" alt="" loading="lazy" decoding="async"><figcaption>Houmous</figcaption><a href="#compose" data-add="dip:houmous" aria-label="Mettre dans mon bol : Houmous"></a></figure><figure><img src="fx/gourmand/t-carotterotie.webp" width="460" height="460" alt="" loading="lazy" decoding="async"><figcaption>Carotte chermoula</figcaption><a href="#compose" data-add="veg:carotterotie" aria-label="Mettre dans mon bol : Carotte chermoula"></a></figure><figure><img src="fx/gourmand/t-choumix.webp" width="460" height="460" alt="" loading="lazy" decoding="async"><figcaption>Choux rouge et blanc</figcaption><a href="#compose" data-add="veg:choumix" aria-label="Mettre dans mon bol : Choux rouge et blanc"></a></figure><figure><img src="fx/gourmand/t-patatedouce.webp" width="460" height="460" alt="" loading="lazy" decoding="async"><figcaption>Patate douce</figcaption><a href="#compose" data-add="veg:patatedouce" aria-label="Mettre dans mon bol : Patate douce"></a></figure><figure><img src="fx/gourmand/t-auberginerotie.webp" width="460" height="460" alt="" loading="lazy" decoding="async"><figcaption>Aubergine</figcaption><a href="#compose" data-add="veg:auberginerotie" aria-label="Mettre dans mon bol : Aubergine"></a></figure><figure class="ptt"><img src="fx/gourmand/t-haricotvert.webp" width="460" height="460" alt="" loading="lazy" decoding="async"><figcaption>Haricots verts</figcaption><a href="#compose" data-add="veg:haricotvert" aria-label="Mettre dans mon bol : Haricots verts"></a></figure>
+  </section>
+
+  <section id="compose" aria-label="Compose ton bol"><div class="cwrap">
+    <div class="cwall tiles"></div>
+    <div class="cbar"><a href="#top">Quitter</a><span id="cprice"></span></div>
+    <canvas id="c" aria-label="Ton bol en 3D"></canvas>
+    <div class="pbowl" id="pbowl" aria-hidden="true"><img src="fx/vide-vert.webp" alt="" fetchpriority="low"><div class="pf" id="pf"></div></div>
+    <div class="panel" id="panel"><noscript><h2>Compose ton bol au comptoir</h2><p>Résidence Hasnaoui, Bir El Djir. Téléphone : 0553 74 62 85.</p></noscript></div>
+  </div></section>
+</main>
+
+<section id="plats">
+  <div class="phead">
+    <h2>Nos plats</h2>
+    <p>Fait maison, sur place ou à emporter.</p>
+  </div>
+  <div class="car" tabindex="0" role="group" aria-label="Nos plats, à faire défiler">
+    <article><img src="fx/plat-bol.webp" alt="Un bol composé : salade, riz, œufs durs, chou-fleur rôti, haricots verts, betterave et olives" loading="lazy" decoding="async"><h3>Le bol composé</h3><p>Base, légumes, protéine, sauce et dip au choix. À partir de 750&nbsp;DA.</p><a class="btn go" href="#compose">Composer mon bol</a></article>
+    <article class="full"><img class="ap" style="background-position:90% 88.89%" src="fx/gourmand/salade-poulet.webp" alt="Salade au poulet grillé dans un bol vert, vue du dessus" loading="lazy" decoding="async"><h3>Salade au poulet grillé</h3><p>Poulet grillé, laitue, tomates cerises, concombre, olives, cornichons, câpres et oignon rouge.</p></article>
+    <article class="full"><img class="ap" style="background-position:100% 88.89%" src="fx/gourmand/salade-fruits.webp" alt="Salade aux fraises, orange, grenade et noix" loading="lazy" decoding="async"><h3>Salade aux fruits</h3><p>Fraises, orange, grenade, avocat, noix, tomates cerises et dés de fromage.</p></article>
+    <article class="full"><img class="ap" style="background-position:0% 100%" src="fx/gourmand/assiette.webp" alt="Assiette avec aubergine gratinée, riz, légumes rôtis et houmous de betterave" loading="lazy" decoding="async"><h3>Assiettes</h3><p>Aubergine gratinée, riz aux petits pois, légumes rôtis, houmous de betterave et citron.</p></article>
+    <article class="full"><img class="ap" style="background-position:10% 100%" src="fx/gourmand/assiette-puree.webp" alt="Assiette de purée avec une aubergine gratinée et du brocoli" loading="lazy" decoding="async"><h3>Assiette purée et aubergine</h3><p>Purée, aubergine gratinée, brocoli et radis, avec une sauce crémeuse aux herbes.</p></article>
+    <article class="full"><img class="ap" style="background-position:20% 100%" src="fx/gourmand/veloute.webp" alt="Velouté vert avec croûtons" loading="lazy" decoding="async"><h3>Veloutés</h3><p>Servis chauds avec leurs croûtons, selon les légumes de saison.</p></article>
+    <article class="full"><img class="ap" style="background-position:30% 100%" src="fx/gourmand/veloute-graines.webp" alt="Velouté jaune aux graines dans un bol vert" loading="lazy" decoding="async"><h3>Velouté aux graines</h3><p>Servi chaud, avec des graines de courge et de tournesol.</p></article>
+    <article class="full"><img class="ap" style="background-position:40% 100%" src="fx/gourmand/tartines.webp" alt="Trois tartines garnies sur une assiette, vues du dessus" loading="lazy" decoding="async"><h3>Tartines</h3><p>Pain complet garni, à prendre dans la vitrine.</p></article>
+    <article class="full"><img class="ap" style="background-position:50% 100%" src="fx/gourmand/burgers.webp" alt="Trois mini burgers et des feuilletés avec une sauce blanche, vus du dessus" loading="lazy" decoding="async"><h3>Mini burgers et feuilletés</h3><p>À manger seuls ou avec un bol.</p></article>
+  </div>
+  <p class="phead small">Formule : bol, boisson, sandwich et dessert. Prix des plats au comptoir.</p>
+</section>
+
+<!-- carte --><section id="carte">
+  <div class="ctop"><h2>Toute la carte</h2><p>Photos d’illustration. Pour les prix qui ne sont pas indiqués, demande au comptoir.</p></div>
+  <div class="fbody"><div class="fnav" role="group" aria-label="Familles de produits"></div><div class="fam"><details><summary><img class="ap" style="background-position:0% 0%" src="img/carte/001-burger-oeuf.webp" width="56" height="56" alt="" loading="lazy" decoding="async"><h3>Sandwichs et salé chaud</h3></summary><ul><li><img class="ap" style="background-position:0% 0%" src="img/carte/001-burger-oeuf.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Burger à l’œuf et salade</span></li><li><img class="ap" style="background-position:10% 0%" src="img/carte/002-sandwich-baguette.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Sandwich baguette aux crudités</span></li><li><img class="ap" style="background-position:20% 0%" src="img/carte/003-sandwich-sesame.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Sandwich au pain sésame</span></li><li><img class="ap" style="background-position:30% 0%" src="img/carte/004-sandwich-fromage.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Sandwich au fromage</span></li><li><img class="ap" style="background-position:40% 0%" src="img/carte/005-sandwich-complet.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Sandwich au pain complet</span></li><li><img class="ap" style="background-position:50% 0%" src="img/carte/006-croque-madame.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Croque-madame</span></li><li><img class="ap" style="background-position:60% 0%" src="img/carte/007-croque-pain-dore.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Croque au pain doré</span></li><li><img class="ap" style="background-position:70% 0%" src="img/carte/008-pizzettes.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Pizzettes aux légumes</span></li><li><img class="ap" style="background-position:80% 0%" src="img/carte/009-bouchees-creme.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Bouchées garnies à la crème</span></li><li><img class="ap" style="background-position:90% 0%" src="img/carte/010-wrap-roule.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Wrap roulé</span></li><li><img class="ap" style="background-position:100% 0%" src="img/carte/011-wrap-triangle.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Wrap plié en triangle</span></li><li><img class="ap" style="background-position:0% 11.11%" src="img/carte/012-chaussons.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Chaussons dorés</span></li><li><img class="ap" style="background-position:10% 11.11%" src="img/carte/013-boules-fromage.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Boules au fromage râpé</span></li><li><img class="ap" style="background-position:20% 11.11%" src="img/carte/014-pain-roule.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Pain roulé farci</span></li></ul></details><details><summary><img class="ap" style="background-position:40% 88.89%" src="img/carte/093-topping-cornichons.webp" width="56" height="56" alt="" loading="lazy" decoding="async"><h3>Toppings</h3></summary><ul><li><img class="ap" style="background-position:40% 88.89%" src="img/carte/093-topping-cornichons.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Cornichons</span></li><li><img class="ap" style="background-position:50% 88.89%" src="img/carte/094-topping-fruits-secs.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Fruits secs</span></li><li><img class="ap" style="background-position:60% 88.89%" src="img/carte/095-topping-noix-graines.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Noix et graines</span></li><li><img class="ap" style="background-position:70% 88.89%" src="img/carte/096-topping-fruits-frais.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Fruits frais</span></li><li><img class="ap" style="background-position:80% 88.89%" src="img/carte/097-topping-legumes-marines.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Légumes marinés</span></li></ul></details><details><summary><img class="ap" style="background-position:40% 22.22%" src="img/carte/027-verrine-fruits-rouges.webp" width="56" height="56" alt="" loading="lazy" decoding="async"><h3>Desserts frais</h3></summary><ul><li><img class="ap" style="background-position:40% 22.22%" src="img/carte/027-verrine-fruits-rouges.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Verrine aux fruits rouges</span></li><li><img class="ap" style="background-position:50% 22.22%" src="img/carte/028-verrine-fruits-jaunes.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Verrine aux fruits jaunes</span></li><li><img class="ap" style="background-position:60% 22.22%" src="img/carte/029-verrine-chocolat.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Verrine au chocolat</span></li><li><img class="ap" style="background-position:70% 22.22%" src="img/carte/030-creme-ramequin.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Crème en ramequin de terre cuite</span></li><li><img class="ap" style="background-position:80% 22.22%" src="img/carte/031-cheesecake.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Part de cheesecake</span></li><li><img class="ap" style="background-position:90% 22.22%" src="img/carte/032-tartelette-amandes.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Tartelette aux amandes</span></li><li><img class="ap" style="background-position:100% 22.22%" src="img/carte/033-gateau-chocolat.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Part de gâteau au chocolat</span></li><li><img class="ap" style="background-position:0% 33.33%" src="img/carte/034-salade-fruits.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Salade de fruits en gobelet</span></li></ul></details><details><summary><img class="ap" style="background-position:40% 11.11%" src="img/carte/016-cookie-noix.webp" width="56" height="56" alt="" loading="lazy" decoding="async"><h3>Biscuits et gâteaux</h3></summary><ul><li><img class="ap" style="background-position:30% 11.11%" src="img/carte/015-cookie-chocolat.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Cookie au chocolat noir</span></li><li><img class="ap" style="background-position:40% 11.11%" src="img/carte/016-cookie-noix.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Cookie aux noix</span></li><li><img class="ap" style="background-position:50% 11.11%" src="img/carte/017-biscuit-coeur-chocolat.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Biscuit cœur chocolat</span></li><li><img class="ap" style="background-position:60% 11.11%" src="img/carte/018-brownie-noix.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Brownie aux noix</span></li><li><img class="ap" style="background-position:70% 11.11%" src="img/carte/019-cake-nature.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Cake nature</span></li><li><img class="ap" style="background-position:80% 11.11%" src="img/carte/020-cake-epices.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Cake aux épices ou à la carotte</span></li><li><img class="ap" style="background-position:90% 11.11%" src="img/carte/021-muffin-noix.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Muffin aux noix</span></li><li><img class="ap" style="background-position:100% 11.11%" src="img/carte/022-gateaux-confiture.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Petits gâteaux à la confiture</span></li><li><img class="ap" style="background-position:0% 22.22%" src="img/carte/023-bouchees-amandes.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Bouchées aux amandes</span></li><li><img class="ap" style="background-position:10% 22.22%" src="img/carte/024-bouchees-energetiques.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Boîte de bouchées énergétiques</span></li><li><img class="ap" style="background-position:20% 22.22%" src="img/carte/025-granola-pot.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Granola en pot BOL</span></li><li><img class="ap" style="background-position:30% 22.22%" src="img/carte/026-biscuits-avoine-pot.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Biscuits d’avoine en pot BOL</span></li></ul></details><details><summary><img class="ap" style="background-position:20% 77.78%" src="img/carte/080-morning-bol.webp" width="56" height="56" alt="" loading="lazy" decoding="async"><h3>Petit-déjeuner et glaces</h3></summary><ul><li><img class="ap" style="background-position:20% 77.78%" src="img/carte/080-morning-bol.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Morning Bol</span></li><li><img class="ap" style="background-position:30% 77.78%" src="img/carte/081-granola-yogurt.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Healthy Granola Yogurt</span></li><li><img class="ap" style="background-position:40% 77.78%" src="img/carte/082-croissant.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Croissant</span></li><li><img class="ap" style="background-position:50% 77.78%" src="img/carte/083-glace-ice-cream.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Glace</span></li></ul></details><details><summary><img class="ap" style="background-position:30% 44.44%" src="img/carte/048-limonades.webp" width="56" height="56" alt="" loading="lazy" decoding="async"><h3>Boissons fraîches</h3></summary><ul><li><img class="ap" style="background-position:100% 33.33%" src="img/carte/044-jus-presses.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Jus pressé<small>Orange, carotte, betterave, concombre, pastèque, cocktail</small></span><b>dès 450 DA</b></li><li><img class="ap" style="background-position:0% 44.44%" src="img/carte/045-eau-detox.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Eau détox<small>Nature et fruits, chia et fruits</small></span><b>dès 300 DA</b></li><li><img class="ap" style="background-position:10% 44.44%" src="img/carte/046-smoothies.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Smoothies<small>Banane, fraise, chocolat, avoine, cacahuètes, whey</small></span><b>dès 600 DA</b></li><li><img class="ap" style="background-position:20% 44.44%" src="img/carte/047-mojitos.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Mojitos<small>Nature, Vichy, classique, fruité, océan</small></span><b>dès 450 DA</b></li><li><img class="ap" style="background-position:30% 44.44%" src="img/carte/048-limonades.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Limonades<small>Fruits rouges, passion, myrtille</small></span></li><li><img class="ap" style="background-position:40% 44.44%" src="img/carte/049-smoothies-proteines.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Smoothies protéinés</span></li><li><img class="ap" style="background-position:70% 66.67%" src="img/carte/074-jus-jufre.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Jus en bouteille Jufré</span></li><li><img class="ap" style="background-position:80% 66.67%" src="img/carte/075-jus-frais-bouteille.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Jus frais en bouteille</span></li><li class=solo><span>Boisson énergisante Pitbull</span></li></ul></details><details><summary><img class="ap" style="background-position:10% 66.67%" src="img/carte/068-jus-abc.webp" width="56" height="56" alt="" loading="lazy" decoding="async"><h3>Juice Therapy et shots</h3></summary><p>1 jus 650 DA, 2 jus 1 200 DA<br>1 shot 200 DA, 6 shots 1 000 DA</p><ul><li><img class="ap" style="background-position:10% 66.67%" src="img/carte/068-jus-abc.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>ABC</span></li><li><img class="ap" style="background-position:20% 66.67%" src="img/carte/069-green-detox.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Green Detox</span></li><li><img class="ap" style="background-position:30% 66.67%" src="img/carte/070-glow-shot.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Glow Shot</span></li><li><img class="ap" style="background-position:40% 66.67%" src="img/carte/071-ginger-shot.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Ginger Shot</span></li><li><img class="ap" style="background-position:50% 66.67%" src="img/carte/072-refresh-shot.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Refresh Shot</span></li><li><img class="ap" style="background-position:60% 66.67%" src="img/carte/073-retinol-shot.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Retinol Shot</span></li></ul></details><details><summary><img class="ap" style="background-position:10% 33.33%" src="img/carte/035-cappuccino.webp" width="56" height="56" alt="" loading="lazy" decoding="async"><h3>Boissons chaudes</h3></summary><ul><li><img class="ap" style="background-position:10% 33.33%" src="img/carte/035-cappuccino.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Cappuccino</span></li><li><img class="ap" style="background-position:20% 33.33%" src="img/carte/036-chocolat-chaud.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Chocolat chaud</span></li><li><img class="ap" style="background-position:30% 33.33%" src="img/carte/037-nespresso.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Nespresso</span></li><li><img class="ap" style="background-position:40% 33.33%" src="img/carte/038-espresso.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Espresso</span></li><li><img class="ap" style="background-position:50% 33.33%" src="img/carte/039-americano.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Americano</span></li><li><img class="ap" style="background-position:60% 33.33%" src="img/carte/040-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Latte</span></li><li><img class="ap" style="background-position:70% 33.33%" src="img/carte/041-macchiato.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Macchiato</span></li><li><img class="ap" style="background-position:80% 33.33%" src="img/carte/042-the.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Thé</span></li><li><img class="ap" style="background-position:90% 33.33%" src="img/carte/043-latte-aromatise.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Latte aromatisé, cannelle ou caramel</span></li></ul></details><details><summary><img class="ap" style="background-position:50% 44.44%" src="img/carte/050-date-latte.webp" width="56" height="56" alt="" loading="lazy" decoding="async"><h3>Cafés glacés et matcha</h3></summary><ul><li><img class="ap" style="background-position:50% 44.44%" src="img/carte/050-date-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Date Latte</span><b>750 DA</b></li><li><img class="ap" style="background-position:60% 44.44%" src="img/carte/051-orange-espresso.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Orange Espresso</span><b>750 DA</b></li><li><img class="ap" style="background-position:70% 44.44%" src="img/carte/052-ice-matcha-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Ice Matcha Latte</span><b>750 DA</b></li><li><img class="ap" style="background-position:80% 44.44%" src="img/carte/053-creamy-banana-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Creamy Banana Latte</span></li><li><img class="ap" style="background-position:90% 44.44%" src="img/carte/054-cookie-iced-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Cookie Iced Latte</span></li><li><img class="ap" style="background-position:100% 44.44%" src="img/carte/055-strawberry-iced-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Strawberry Iced Latte</span></li><li><img class="ap" style="background-position:0% 55.56%" src="img/carte/056-creme-brulee-iced-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Crème Brûlée Iced Latte</span></li><li><img class="ap" style="background-position:10% 55.56%" src="img/carte/057-spanish-iced-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Spanish Iced Latte</span></li><li><img class="ap" style="background-position:20% 55.56%" src="img/carte/058-tiramisu-iced-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Tiramisu Iced Latte</span></li><li><img class="ap" style="background-position:30% 55.56%" src="img/carte/059-iced-latte-americano.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Iced Latte ou Americano</span></li><li><img class="ap" style="background-position:40% 55.56%" src="img/carte/060-the-glace.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Thé glacé</span></li><li><img class="ap" style="background-position:50% 55.56%" src="img/carte/061-matcha-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Matcha Latte</span></li><li><img class="ap" style="background-position:60% 55.56%" src="img/carte/062-vanilla-matcha-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Vanilla Matcha Latte</span></li><li><img class="ap" style="background-position:70% 55.56%" src="img/carte/063-strawberry-matcha-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Strawberry Matcha Latte</span></li><li><img class="ap" style="background-position:80% 55.56%" src="img/carte/064-ube-matcha-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Ube Matcha Latte</span></li><li><img class="ap" style="background-position:90% 55.56%" src="img/carte/065-pistachio-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Pistachio Latte</span></li><li><img class="ap" style="background-position:100% 55.56%" src="img/carte/066-ube-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Ube Latte</span></li><li><img class="ap" style="background-position:0% 66.67%" src="img/carte/067-vanilla-ube-latte.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Vanilla Ube Latte</span></li></ul></details><details><summary><img class="ap" style="background-position:90% 66.67%" src="img/carte/076-pain-maison.webp" width="56" height="56" alt="" loading="lazy" decoding="async"><h3>Pains</h3></summary><ul><li><img class="ap" style="background-position:90% 66.67%" src="img/carte/076-pain-maison.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Pain maison</span></li><li><img class="ap" style="background-position:100% 66.67%" src="img/carte/077-ftira.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Ftira</span></li><li><img class="ap" style="background-position:0% 77.78%" src="img/carte/078-pain-complet-graines.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Pain complet aux graines</span></li><li><img class="ap" style="background-position:10% 77.78%" src="img/carte/079-galettes.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Galettes</span></li></ul></details><details><summary><img class="ap" style="background-position:70% 77.78%" src="img/carte/085-confitures.webp" width="56" height="56" alt="" loading="lazy" decoding="async"><h3>Coin épicerie</h3></summary><ul><li><img class="ap" style="background-position:60% 77.78%" src="img/carte/084-pates-a-tartiner.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Pâtes à tartiner et pâte de dattes</span></li><li><img class="ap" style="background-position:70% 77.78%" src="img/carte/085-confitures.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Confitures</span></li><li><img class="ap" style="background-position:80% 77.78%" src="img/carte/086-fruits-au-sirop.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Fruits au sirop</span></li><li><img class="ap" style="background-position:90% 77.78%" src="img/carte/087-olives-legumes-bocal.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Olives et légumes en bocal</span></li><li><img class="ap" style="background-position:100% 77.78%" src="img/carte/088-sirops.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Sirops</span></li><li><img class="ap" style="background-position:0% 88.89%" src="img/carte/089-sauces.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Sauces en bouteille</span></li><li><img class="ap" style="background-position:10% 88.89%" src="img/carte/090-graines-sachet.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Graines et mélanges en sachet</span></li><li><img class="ap" style="background-position:20% 88.89%" src="img/carte/091-epices.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Épices</span></li><li><img class="ap" style="background-position:30% 88.89%" src="img/carte/092-tisanes.webp" width="480" height="480" alt="" loading="lazy" decoding="async"><span>Tisanes</span></li></ul></details></div></div>
+</section><!-- /carte -->
+<div class="strip tiles" aria-hidden="true"></div>
+<section id="infos">
+  <div class="come">
+    <h2>Nous trouver à Bir El Djir</h2>
+    <p class="hours"><b>9h à 20h</b>Fermé le vendredi<span id="now"></span></p>
+    <div class="hbtn"><a class="btn go" href="https://www.google.com/maps/dir/?api=1&amp;destination=35.706709,-0.5552404">Itinéraire</a><a class="btn line" href="tel:+213553746285">Appeler</a></div>
+  </div>
+  <a class="tour" href="https://my.matterport.com/show/?m=9awe3ZVE3Rx"><img src="img/lieu/comptoir-800.webp" srcset="img/lieu/comptoir-800.webp 800w, img/lieu/comptoir-1200.webp 1200w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="738" alt="Le comptoir et la vitrine à salades de BOL Bistrot Gourmand" loading="lazy" decoding="async"><span><b>Le comptoir</b><i class="btn">Visiter en 360°</i></span></a>
+  <dl class="facts">
+    <div><dt>Adresse</dt><dd>Résidence Hasnaoui, Bir El Djir, Oran, près du rond-point Hasnaoui</dd></div>
+    <div><dt>Téléphone</dt><dd><a href="tel:+213553746285">0553 74 62 85</a></dd></div>
+    <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/bol_bistrotasalade/">@bol_bistrotasalade</a></dd></div>
+  </dl>
+  <img class="ph" src="img/lieu/salle-800.webp" srcset="img/lieu/salle-800.webp 800w, img/lieu/salle-1200.webp 1200w" sizes="(min-width:900px) 34vw, 100vw" width="800" height="574" alt="La salle et ses assiettes au mur" loading="lazy" decoding="async">
+  <img class="ph" src="img/lieu/facade-800.webp" srcset="img/lieu/facade-800.webp 800w, img/lieu/facade-1200.webp 1200w" sizes="(min-width:900px) 34vw, 100vw" width="800" height="349" alt="La terrasse et l’enseigne de BOL Bistrot Gourmand, Résidence Hasnaoui" loading="lazy" decoding="async">
+  
+  <!-- seo --><details class="liste"><summary>Tous les ingrédients des bols</summary><dl><div><dt>Bases</dt><dd>Pâtes, riz, lentilles, patate épicée, patate piquante, boulgour, laitue, mesclun</dd></div><div><dt>Légumes</dt><dd>Concombre, tomate, carotte râpée, betterave râpée, betterave cuite, carotte chermoula, brocoli, chou-fleur, chou rouge, chou vert, haricots verts, maïs, patate douce, poivron rouge et vert, courgette, aubergine, pois chiches, fenouil, choux rouge et blanc, pommes de terre, olives, oignons caramélisés, champignons, oignon rouge, haricots rouges</dd></div><div><dt>Protéines</dt><dd>Poulet grillé, viande hachée, poulet haché, thon à l’huile, œufs, falafels, saumon fumé, feta</dd></div><div><dt>Sauces</dt><dd>Yaourt menthe, yaourt piquant, pesto, pesto rosso, moutarde, aux herbes, huile d’olive et balsamique, mayo piquante, mayo fumée, sweet chili, César, moutarde miel, yaourt citron</dd></div><div><dt>Dips</dt><dd>Houmous betterave, houmous, tzatziki, guacamole, crème d’aubergine</dd></div></dl></details><!-- /seo -->
+  <div class="gal"><h2>Le bistrot en photos</h2>
+    <figure class="l"><img src="img/lieu/entree-800.webp" srcset="img/lieu/entree-800.webp 800w, img/lieu/entree-1200.webp 1200w" sizes="(min-width:900px) 50vw, 100vw" width="800" height="533" alt="L’entrée du bistrot, l’enseigne et les tables bleues de la terrasse" loading="lazy" decoding="async"><figcaption>L’entrée</figcaption></figure>
+    <figure class="l"><img src="img/lieu/bar-800.webp" srcset="img/lieu/bar-800.webp 800w, img/lieu/bar-1200.webp 1200w" sizes="(min-width:900px) 50vw, 100vw" width="800" height="533" alt="Le bar à salades avec ses légumes, ses sauces et ses dips en bols blancs" loading="lazy" decoding="async"><figcaption>Le bar à salades</figcaption></figure>
+    <figure class="l"><img src="img/lieu/epicerie-800.webp" width="800" height="800" alt="Les étagères de l’épicerie : bocaux, pots et sachets" loading="lazy" decoding="async"><figcaption>Le coin épicerie</figcaption></figure>
+    <figure class="l"><img src="img/lieu/terrasse-800.webp" srcset="img/lieu/terrasse-800.webp 800w, img/lieu/terrasse-1200.webp 1200w" sizes="(min-width:900px) 50vw, 100vw" width="800" height="533" alt="La terrasse sous les arcades, avec ses tables bleues et ses plantes" loading="lazy" decoding="async"><figcaption>La terrasse</figcaption></figure>
+  </div>
+</section>
+<footer><span>BOL Bistrot Gourmand</span><span>Résidence Hasnaoui, Bir El Djir, Oran</span></footer>
+<nav id="mbar" aria-label="Rubriques"><a href="#top" data-v="home">Accueil</a><a href="#compose" data-v="compose">Composer</a><a href="#plats" data-v="plats">Plats</a><a href="#infos" data-v="infos">Infos</a></nav>
+<div id="toast" role="status"></div>
+<script src="extras.js" defer></script>
+<script type="module">
+// composer: choices, price, ticket. No three.js here, so it works even if the 3D never loads.
+{
+const $=id=>document.getElementById(id);
+// ---------- data
+const F=[
+ {id:'dec',n:'Bol Découverte',pr:750,q:{base:2,veg:2,prot:1,sauce:1,dip:1}},
+ {id:'sav',n:'Bol Savouré',pr:950,q:{base:2,veg:3,prot:1,sauce:1,dip:1}},
+ {id:'gou',n:'Bol Gourmand',pr:1250,q:{base:2,veg:4,prot:1,sauce:1,dip:1}}];
+const I={
+ base:[['pates','Pâtes'],['riz','Riz'],['lentilles','Lentilles'],['patateepicee','Patate épicée'],['patatepiquante','Patate piquante'],['boulgour','Boulgour'],['laitue','Laitue'],['mesclun','Mesclun']],
+ veg:[['concombre','Concombre'],['tomate','Tomate'],['carotte','Carotte râpée'],['betteraverapee','Betterave râpée'],['betterave','Betterave cuite'],['carotterotie','Carotte chermoula'],['brocoli','Brocoli'],['choufleur','Chou-fleur'],['chou','Chou rouge'],['chouvert','Chou vert'],['haricotvert','Haricots verts'],['mais','Maïs'],['patatedouce','Patate douce'],['poivron','Poivron rouge et vert'],['courgette','Courgette'],['auberginerotie','Aubergine'],['poischiche','Pois chiches'],['fenouil','Fenouil'],['choumix','Choux rouge et blanc'],['pommeterre','Pommes de terre'],['olive','Olives'],['oignoncara','Oignons caramélisés'],['champi','Champignons'],['oignon','Oignon rouge'],['haricotrouge','Haricots rouges']],
+ prot:[['poulet','Poulet grillé'],['viande','Viande hachée'],['pouletemiette','Poulet haché'],['thon',"Thon à l’huile"],['oeuf','Œufs'],['falafel','Falafels'],['saumon','Saumon fumé'],['feta','Feta']],
+ sauce:[['yaourtmenthe','Yaourt menthe','#e6efd0'],['yaourtpiquant','Yaourt piquant','#f4cfa6'],['pesto','Pesto','#5f8f2f'],['pestorosso','Pesto rosso','#b5432a'],['moutarde','Moutarde','#e7b33a'],['herbes','Aux herbes','#a9bf6a'],['balsamique',"Huile d’olive et balsamique",'#4a2a24'],['mayopiquante','Mayo piquante','#ee9a63'],['mayofumee','Mayo fumée','#dfb27c'],['sweetchili','Sweet chili','#d9481f'],['cesar','César','#efe2b8'],['moutardemiel','Moutarde miel','#f0c04e'],['yaourt','Yaourt citron','#f8f4e6']],
+ dip:[['houmousbet','Houmous betterave'],['houmous','Houmous'],['tzatziki','Tzatziki'],['guacamole','Guacamole'],['aubergine',"Crème d’aubergine"]]};
+const da=n=>String(n).replace(/\B(?=(\d{3})+$)/g,'\u00a0')+'\u00a0DA';
+const CAT={base:'Bases',veg:'Légumes',prot:'Protéine',sauce:'Sauce',dip:'Dip'};
+const TXT={base:['Choisis tes bases','Au fond du bol.'],veg:['Tes légumes','Touche encore une fois pour enlever.'],prot:['Ta protéine','Posée au milieu.'],sauce:['Ta sauce','Versée sur le dessus.'],dip:['Ton dip','Servi à côté.']};
+const find=(c,id)=>I[c].find(x=>x[0]===id);
+const PHOTOS_OK=true,DIP_KEYS=new Set(I.dip.map(d=>d[0]));
+const listeners=[];const emit=a=>{listeners.forEach(f=>f(a));photoSync(a);maybe3d()};
+function vegSlot(i,q){const a=-Math.PI/2+i*2*Math.PI/q+Math.PI/q,r=1.7;return[Math.cos(a)*r,Math.sin(a)*r]}
+// ---------- composer state
+let st={step:0,f:null,p:{},no:{}};const PREV=[];
+// protein, sauce and dip can be left out: st.no remembers that "Sans" was chosen
+const SANS={prot:'Sans protéine',sauce:'Sans sauce',dip:'Sans dip'};
+const names=c=>{const v=(st.p[c]||[]).map(id=>find(c,id)[1]);return v.length?v:st.no?.[c]?[SANS[c]]:[]};
+const full=i=>{const c=flow()[i],n=(st.p[c]||[]).length;return i===0?!!form():c==='veg'||c==='base'?n>0:c==='done'||n===form()?.q[c]||!!st.no?.[c]};
+const open=i=>{for(let k=0;k<i;k++)if(!full(k))return false;return true};
+// each vegetable keeps its own place in the bowl, so removing one never moves the others
+const slots={};function slot(id){const v=st.p.veg||[];for(const k in slots)if(!v.includes(k)||slots[k]>=(form()?.q.veg||9))delete slots[k];
+ for(const k of v)if(!(k in slots)){let n=0;while(Object.values(slots).includes(n))n++;slots[k]=n}return slots[id]||0}
+const flow=()=>['form',...Object.keys((F.find(x=>x.id===st.f)||F[0]).q),'done'];
+const form=()=>F.find(x=>x.id===st.f);
+
+function chip(c,it,on){const img=it[0]==='sans'?'<span class="sw sans"></span>':c==='sauce'?`<span class="sw" style="background:${it[2]}"></span>`:`<img src="thumbs/${it[0]}.webp" alt="">`;return`<button class="chip ${on?'on':''}" data-c="${c}" data-i="${it[0]}" aria-pressed="${on}">${img}${it[1]}</button>`}
+function render(){
+ const fl=flow(),s=fl[st.step],f=form();let h='';
+ const ok=full(st.step);
+ const steps=`<div class="steps">${fl.slice(0,-1).map((c,i)=>`<button data-s="${i}" class="${i<=st.step?'on':''}" ${i===st.step?'aria-current="step"':''} ${open(i)?'':'disabled'}><i></i>${c==='form'?'Formule':CAT[c]}</button>`).join('')}</div>`;
+ if(s==='form')h=`<div class="ptop"><h2>Choisis ta formule</h2></div>${steps}<div class="forms">${F.map(x=>`<button class="form ${st.f===x.id?'on':''}" data-f="${x.id}"><b>${x.n}</b><em>${da(x.pr)}</em><span>${Object.entries(x.q).map(([c,n])=>n+' '+(c==='veg'?(n>1?'légumes':'légume'):(c==='base'?'base':CAT[c].toLowerCase())+(n>1?'s':''))).join(', ').replace(', 1 sauce, 1 dip',', sauce et dip')}</span></button>`).join('')}</div>`;
+ else if(s==='done')h=`<div class="ptop"><h2>Voilà ton bol</h2></div>${steps}<p class="note">Montre cet écran au comptoir de Bir El Djir.</p>`;
+ else{const q=f.q[s],sel=st.p[s]||[];h=`<div class="ptop"><h2>${TXT[s][0]}</h2><span class="count">${sel.length} / ${q}</span></div>${steps}<p class="note" style="margin:0 0 4px">${TXT[s][1]}</p><div class="chips ${I[s].length>5?"many":""}">${SANS[s]?chip(s,['sans',SANS[s]],!!st.no?.[s]):''}${I[s].map(it=>chip(s,it,sel.includes(it[0]))).join('')}</div>`}
+ const lines=f?Object.keys(f.q).map(c=>{const v=names(c);return`<li class="${v.length?'':'todo'}"><b>${CAT[c]}</b><span>${v.length?v.join(', '):'…'}</span></li>`}).join(''):'';
+ const mini=f?Object.keys(f.q).flatMap(names).join(', '):'';
+ h+=`<div class="ticket">${f?`<div class="mini">${s==='done'?`<b>${f.n}</b>`:''}${mini||f.n}</div><ul><li><b>Formule</b><span>${f.n}</span></li>${lines}</ul><div class="total">Total <span>${da(f.pr)}</span></div>`:''}</div>`;
+ h+=s==='done'?`<figure class="ex"><img src="img/bowl.jpg" alt="Un bol servi au bistrot" loading="lazy" decoding="async"><figcaption>Un vrai bol, servi au bistrot.</figcaption></figure><div class="nav"><a class="btn go" href="https://www.google.com/maps/dir/?api=1&destination=35.706709,-0.5552404">Itinéraire</a><a class="btn line" href="tel:+213553746285">Appeler</a></div><div class="nav"><button class="btn lien" data-a="back">Retour</button><button class="btn lien" data-a="share">Copier mon bol</button><button class="btn lien" data-a="again">Recommencer</button></div>`
+  :`<div class="nav">${st.step?'<button class="btn back" data-a="back">Retour</button>':''}<button class="btn go" data-a="next" ${ok?'':'disabled'}>${st.step===fl.length-2?'Voir mon bol':(s==='veg'||s==='base')&&(st.p[s]||[]).length&&st.p[s].length<f.q[s]?'Continuer avec '+st.p[s].length:'Suivant'}</button></div>`;
+ const pn=$('panel'),old=pn.querySelector('.chips'),keep=old&&pn.dataset.step===s?[old.scrollLeft,old.scrollTop]:null,ae=pn.contains(document.activeElement)?document.activeElement.dataset:null;
+ const foc=ae&&(ae.i?`[data-i="${ae.i}"]`:ae.f?`[data-f="${ae.f}"]`:'h2');
+ pn.innerHTML=h;pn.dataset.step=s;pn.classList.toggle('done',s==='done');
+ // same step: the list stays where the visitor left it; keyboard focus follows
+ if(keep){const c=pn.querySelector('.chips');c.scrollLeft=keep[0];c.scrollTop=keep[1]}
+ if(foc){const e=pn.querySelector(foc)||pn.querySelector('h2');if(e.tagName==='H2')e.tabIndex=-1;e.focus({preventScroll:true})}
+ [...$('panel').querySelectorAll('.ticket li')].forEach((li,i)=>{const t=li.textContent;if(PREV[i]!==undefined&&PREV[i]!==t&&!li.classList.contains('todo'))li.classList.add('new');PREV[i]=t});
+ $('cprice').textContent=f?da(f.pr):'';
+ window.claude?.hot?.snapshot?.(()=>st);save();
+}
+const KEEP='bol-en-cours';
+function save(){try{if(st.f||Object.values(st.p).some(v=>v.length))localStorage.setItem(KEEP,JSON.stringify({t:Date.now(),st}));else localStorage.removeItem(KEEP)}catch{}} // private windows may refuse
+const saved=()=>{try{const d=JSON.parse(localStorage.getItem(KEEP));return d&&Date.now()-d.t<6*36e5?d.st:null}catch{return null}}; // six hours
+// phones: history.state = {bol: step, base: first step reached here}, one entry per step
+const hist=()=>document.body.classList.contains('app')&&location.hash==='#compose';
+const mark=(k,base,push)=>{try{history[push?'pushState':'replaceState']({bol:k,base},'')}catch{}};
+let wanted=null;
+function enter(){if(!hist()||history.state?.bol!==undefined)return;const b=Math.min(st.step,st.f?1:0);mark(b,b);for(let k=b+1;k<=st.step;k++)mark(k,b,true)}
+// the timer: a frame that refuses to go back must not block the button
+function go(n){const from=st.step,h=hist()?history.state:null;
+ if(h?.bol===from&&n<from){const k=Math.max(n,h.base);if(k<from){wanted=n;history.go(k-from);setTimeout(()=>{if(wanted===null)return;wanted=null;mark(n,n);st.step=n;render()},300);return}mark(n,n)}
+ st.step=n;if(h?.bol===from)for(let k=from+1;k<=n;k++)mark(k,h.base,true);
+ render()}
+addEventListener('popstate',e=>{const k=e.state?.bol;if(k===undefined||!hist()){if(wanted!==null){st.step=wanted;wanted=null;render()}return}
+ if(wanted!==null&&wanted!==k)mark(wanted,wanted);
+ let n=wanted??k;wanted=null;while(n&&!open(n))n--;st.step=n;render()});
+addEventListener('hashchange',()=>setTimeout(enter));
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2400)}
+$('panel').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const a=b.dataset.a;
+ if(a==='next')return go(Math.min(flow().length-1,st.step+1));
+ if(a==='back')return go(Math.max(0,st.step-1));
+ if(a==='again'){st={step:st.step,f:null,p:{},no:{}};PREV.length=0;go(0);return emit()}
+ if(a==='share'){const f=form(),txt=`Mon ${f.n} chez BOL Bistrot Gourmand : `+Object.keys(f.q).map(c=>names(c).join(', ')).filter(Boolean).join(' + ')+` (${da(f.pr)}). Résidence Hasnaoui, Bir El Djir, Oran Instagram @bol_bistrotasalade`;navigator.clipboard?.writeText(txt).then(()=>toast('Copié. Tu peux le coller dans un message.'),()=>toast(txt));return}
+ if(b.dataset.s)return go(+b.dataset.s);
+ if(b.dataset.f){st.f=b.dataset.f;const q=form().q;for(const c in st.p)st.p[c]=st.p[c].slice(0,q[c]);if(document.body.classList.contains('app'))go(1);else render();return emit()}
+ if(b.dataset.c){const c=b.dataset.c,id=b.dataset.i,no=st.no=st.no||{};if(id==='sans'){no[c]=!no[c];st.p[c]=[];render();return emit()}no[c]=false;const q=form().q[c],sel=st.p[c]=st.p[c]||[],k=sel.indexOf(id);let added=null;
+  if(k>=0)sel.splice(k,1);
+  else if(sel.length>=q&&q>1){const n=$('panel').querySelector('.count');n.classList.remove('hop');void n.offsetWidth;n.classList.add('hop');return toast(`Tu as déjà tes ${q} ${c==='veg'?'légumes':'bases'}. Touches-en un pour l’enlever.`)}
+  else{if(sel.length>=q)sel.shift();sel.push(id);added=c+':'+id}
+  render();emit(added)}
+});
+
+// home: a formula card opens the composer with that formula already chosen
+document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>{st.f=b.dataset.pick;const q=form().q;for(const c in st.p)st.p[c]=st.p[c].slice(0,q[c]);st.step=1;render();emit();if(document.body.classList.contains('app')){location.hash='compose';return}
+ $('compose').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}));
+
+// home: a food photo opens the composer with that food already in the bowl
+document.querySelectorAll('#envie [data-add]').forEach(a=>a.addEventListener('click',()=>{const[c,id]=a.dataset.add.split(':'),sel=st.p[c]=st.p[c]||[],q=form()?.q[c]||(c==='veg'?2:1);
+ if(st.no)st.no[c]=false;if(!sel.includes(id)){if(sel.length>=q)sel.shift();sel.push(id)}st.step=st.f?flow().indexOf(c):0;render();emit(c+':'+id);toast(find(c,id)[1]+(st.f?' : c’est dans ton bol.':' : c’est noté. Choisis ta formule.'))}));
+
+// the small pictures of every list are fetched while the visitor reads the first one, so no list opens empty
+const thumbs=()=>{if(thumbs.on)return;thumbs.on=[];for(const c of['base','veg','prot','dip'])for(const x of I[c]){const i=new Image();i.src=`thumbs/${x[0]}.webp`;thumbs.on.push(i)}};
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){thumbs();o.disconnect()}}).observe($('compose'));
+
+// ---------- the bowl in photos (first, and kept if the 3D can't start)
+const pb=$('pbowl'),pf=$('pf');let pbKeys='';
+function drizzlePath(){let d='';for(let i=0;i<=60;i++){const u=i/60,x=-1.95+3.9*u+.12*Math.sin(u*31),z=Math.sin(u*Math.PI*5+.4)*1.05*Math.pow(Math.sin(u*Math.PI),.6)+.08*Math.sin(u*47);d+=(i?'L':'M')+(50+x*12.5).toFixed(2)+' '+(50+z*12.5).toFixed(2)}return d}
+function photoSync(added){const f=form(),p=st.p,items=[];
+ if(f){const nb=(p.base||[]).length;(p.base||[]).forEach((id,i)=>items.push({k:'base:'+id+':'+nb,src:`photos/${id}.webp`,x:50,y:50,w:68,clip:nb>1?(i?'inset(0 0 0 50%)':'inset(0 50% 0 0)'):''}));
+  (p.veg||[]).forEach(id=>{const i=slot(id),[x,z]=vegSlot(i,f.q.veg);items.push({k:'veg:'+id+':'+i+':'+f.q.veg,src:`photos/${id}.webp`,x:50+x*12.5,y:50+z*12.5,w:33})});
+  (p.prot||[]).forEach(id=>items.push({k:'prot:'+id,src:`photos/${id}.webp`,x:50,y:50,w:36}))}
+ const sc=(p.sauce||[])[0],dp=(p.dip||[])[0],key=items.map(i=>i.k).join('|')+'|'+sc+'|'+dp;if(key===pbKeys)return;pbKeys=key;
+ pf.textContent='';
+ for(const it of items){const im=new Image();im.src=it.src;im.alt='';im.style.cssText=`left:${it.x}%;top:${it.y}%;width:${it.w}%;${it.clip?'clip-path:'+it.clip:''}`;if(added&&it.k.startsWith(added+':'))im.className='in';pf.append(im)}
+ if(sc){const sv=document.createElementNS('http://www.w3.org/2000/svg','svg');sv.setAttribute('viewBox','0 0 100 100');const pa=document.createElementNS('http://www.w3.org/2000/svg','path');pa.setAttribute('d',drizzlePath());pa.setAttribute('stroke',find('sauce',sc)[2]);if(added==='sauce:'+sc)pa.setAttribute('class','in');sv.append(pa);pf.append(sv)}
+ if(dp){const d=document.createElement('div');d.className='pdip';const im=new Image();im.src=`photos/${dp}.webp`;im.alt='';d.append(im);if(added==='dip:'+dp)d.style.animation='pdrop .6s cubic-bezier(.3,1.4,.5,1)';pf.append(d)}}
+const side=matchMedia('(orientation:landscape) and (max-height:500px)'); // phone held sideways: panel on the right
+function placeBowl(){pb.parentNode.style.setProperty('--ph',$('panel').offsetHeight+'px');const W=innerWidth,H=pb.parentNode.clientHeight||innerHeight,wide=W>=900&&!side.matches;let D,cx,cy;
+ if(wide){D=Math.min(H*.66,W*.42);cx=W*.26;cy=H/2}else if(side.matches){const w=W-$('panel').offsetWidth;D=Math.min(w*.86,H-70);cx=w/2;cy=H/2+22}else{const ph=$('panel').offsetHeight,av=Math.max(150,H-ph-50);D=Math.min(W*.82,av);cx=W/2;cy=(H-ph+44)/2}
+ pb.style.cssText=`width:${D}px;left:${cx}px;top:${cy}px`}
+addEventListener('resize',placeBowl);new ResizeObserver(placeBowl).observe($('panel'));
+
+// ---------- 3D: loaded when the composer comes near. It takes over from the photos as soon as it is ready, with whatever is already in the bowl
+let three=null,want3d=false,ok3d=true;
+function maybe3d(){if(three&&ok3d&&!document.body.classList.contains('has3d')){document.body.classList.add('has3d');three.size()}}
+const api={side:()=>side.matches,I,find,DIP_KEYS,vegSlot,slot,st:()=>st,form,done:()=>flow()[st.step]==='done',onChange:f=>listeners.push(f),live:()=>document.body.classList.contains('has3d'),show:on=>{ok3d=on;if(on)maybe3d();else document.body.classList.remove('has3d')}};
+const files3d=()=>{if(files3d.done)return;files3d.done=true;
+ for(const f of['lib/three.module.min.js','lib/addons/loaders/GLTFLoader.js','lib/addons/utils/BufferGeometryUtils.js','bol3d.js','grains/grains.js','pinces/pinces.js','bases/bases.js','rendu/leger.js','rendu/rendu.js','rendu/appetit.js','rendu/bol-vert.js']){const l=document.createElement('link');l.rel='modulepreload';l.href=f;document.head.append(l)}
+ window.bolFile=fetch('models/bol.json').then(r=>{if(!r.ok)throw Error(r.status);return r.blob()});window.bolFile.catch(()=>{window.bolFile=null})};
+const small3d=()=>document.body.classList.contains('app');
+function load3d(){if(want3d)return;want3d=true;files3d(); // all the files at once instead of one after the other
+ import('./bol3d.js').then(m=>m.start(api)).then(t=>{three=t;maybe3d()}).catch(e=>{console.warn('3D indisponible, on garde les photos',e);if(!load3d.again){load3d.again=true;setTimeout(()=>{want3d=false;load3d()},3000)}})} // a cut in the network: one more try
+let near3d;new IntersectionObserver(es=>{clearTimeout(near3d);if(es[0].isIntersecting)near3d=setTimeout(load3d,small3d()?0:250)},{rootMargin:'-80px 0px'}).observe($('compose'));
+// the home screen never waits for it: start on the first scroll, or once the phone is idle
+// (computers). Phones only fetch the files in advance: starting it there would make the first scroll stutter
+const later=f=>addEventListener('load',()=>setTimeout(()=>(window.requestIdleCallback||setTimeout)(f),2500));
+if(matchMedia('(max-width:899px),(orientation:landscape) and (max-height:500px)').matches)later(()=>{if(navigator.connection?.saveData)return;if(!want3d)files3d();thumbs()});
+else{addEventListener('scroll',files3d,{once:true,passive:true});let last=0;addEventListener('scroll',()=>last=performance.now(),{passive:true});const calm=()=>performance.now()-last>900?load3d():setTimeout(calm,500);later(calm)}
+// phones: the shortcut bar hides while the composer is on screen
+new IntersectionObserver(es=>document.body.classList.toggle('in-compose',es[0].isIntersecting),{threshold:.35}).observe($('compose'));
+
+// ---------- phone version: one screen per section, chosen by the hash, so the phone's Back button works
+const small=matchMedia('(max-width:899px),(orientation:landscape) and (max-height:500px)'),VIEWS={compose:'compose',plats:'plats',infos:'infos'};
+function view(){const B=document.body,app=small.matches,v=VIEWS[location.hash.slice(1)]||'home',was=B.dataset.view;B.classList.toggle('app',app);
+ if(!app){delete B.dataset.view;if(was)dispatchEvent(new Event('resize'));return}
+ B.dataset.view=v;document.querySelectorAll('#mbar a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(was!==v){scrollTo(0,0);dispatchEvent(new Event('resize'))}} // the bowl measures its space again once visible
+addEventListener('hashchange',view);small.addEventListener('change',view);view();
+
+// menu lists: folded on phones, one family at a time on computers
+{const D=[...document.querySelectorAll(".fam details")],N=document.querySelector(".fnav");N.innerHTML=D.map((d,i)=>`<button data-k="${i}">${d.querySelector("h3").textContent}</button>`).join("");const pick=k=>{D.forEach((d,i)=>d.open=i===k);[...N.children].forEach((b,i)=>b.setAttribute("aria-pressed",i===k))};N.onclick=e=>{const b=e.target.closest("button");if(b){pick(+b.dataset.k);if(N.closest("#carte").getBoundingClientRect().top<-200)N.closest("#carte").scrollIntoView()}};const f=()=>pick(small.matches?-1:0);f();small.addEventListener("change",f)}
+
+// ---------- open right now? (Oran time, 9h to 20h, closed on Friday)
+function openNow(){const d=new Date(Date.now()+36e5),day=d.getUTCDay(),h=d.getUTCHours();
+ $('now').textContent=day!==5&&h>=9&&h<20?'Ouvert en ce moment':'Fermé en ce moment, on rouvre '+(day!==5&&h<9?"aujourd’hui":day===4&&h>=20||day===5?'samedi':'demain')+' à 9h'}
+openNow();setInterval(openNow,6e4);
+// phones: dish photos fetched quietly, one at a time, so the Plats screen opens full. A family of the menu loads whole as soon as a finger touches it
+{let started=false;const line=async l=>{for(const e of l){await new Promise(ok=>{const i=new Image();i.fetchPriority='low';i.onload=i.onerror=ok;i.src=e.src});e.loading='eager'}};
+ const begin=()=>{if(started||!small.matches||navigator.connection?.saveData)return;started=true;line(document.querySelectorAll('.car img,.fam summary img'))};
+ if(document.readyState==='complete')setTimeout(begin,1200);else addEventListener('load',()=>setTimeout(begin,1200));
+ document.querySelectorAll('.fam details').forEach(d=>{const all=()=>d.querySelectorAll('li img').forEach(i=>i.loading='eager');d.addEventListener('pointerdown',all,{once:true,passive:true});d.addEventListener('toggle',()=>small.matches&&d.open&&all())})}
+
+const start=d=>{if(!d||d.f===undefined)d=saved();
+ if(d&&d.f!==undefined){st=d;st.no=st.no||{};if(!form())st.f=null;for(const c in st.p)st.p[c]=I[c]?st.p[c].filter(id=>find(c,id)):[];while(st.step&&!open(st.step))st.step--} // foods no longer on the menu
+ enter();render();photoSync();placeBowl()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??null);
+}
+</script>
+</body>
+</html>
