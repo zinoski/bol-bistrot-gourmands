@@ -17,7 +17,7 @@
 .fx-disc{position:absolute;border-radius:50%;cursor:grab;touch-action:pan-y;width:min(128vh,70vw);aspect-ratio:1;right:calc(min(128vh,70vw)*-.22);top:calc(50% + 32px);transform:translateY(-50%)}
 .fx-disc.drag{cursor:grabbing}
 .fx-wood{position:absolute;inset:0;border-radius:50%;
- background-size:100%;box-shadow:0 34px 60px var(--ombre-3)}
+ background-size:100%;box-shadow:var(--sol)}
 .near .fx-wood{background-image:url(fx/table.webp)}
 .fx-wood{will-change:transform}.fx-disc::after{z-index:0;content:'';position:absolute;inset:0;border-radius:50%;pointer-events:none;background:radial-gradient(circle at 22% 18%,var(--lueur),#0000 58%),radial-gradient(circle at 80% 88%,var(--ombre-2),#0000 62%)}
 .fx-rot{z-index:1;position:absolute;inset:0;will-change:transform}
@@ -31,7 +31,7 @@
 /* dip and finished bowl: the ticket moves into the panel so nothing covers the bowl */
 .fx-cmp .fx-rcpt.end{opacity:0}@media(min-width:1180px){body.fx-rc #panel:is(.done,[data-step=dip],[data-step=supp]) .ticket{display:block}body.fx-rc #panel:is([data-step=dip],[data-step=supp]) .ticket ul{display:none}}
 .fx-slot{height:14px;border-radius:8px;background:var(--mousse);position:relative;z-index:2}
-.fx-paper{max-height:calc(62vh - 92px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;margin:-8px 8px 0;background:var(--clair);color:var(--encre);font:1rem/1.35 var(--texte);padding:16px 12px;
+.fx-paper{max-height:calc(62vh - 92px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;margin:-8px 8px 0;background:var(--papier);color:var(--encre);font:1rem/1.35 var(--texte);padding:16px 12px;
  -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/12px 7px repeat-x,linear-gradient(#000 0 0) top/100% calc(100% - 7px) no-repeat;
  mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/12px 7px repeat-x,linear-gradient(#000 0 0) top/100% calc(100% - 7px) no-repeat}
 .fx-paper h4{margin:0;text-align:center;font:400 1.125rem/1.1 var(--titre)}
@@ -41,7 +41,7 @@
 .fx-paper .l{display:flex;justify-content:space-between;gap:8px;overflow:hidden}
 .fx-paper .l.new{animation:fx-print .5s steps(6) both}
 @keyframes fx-print{from{max-height:0;opacity:.2}to{max-height:40px;opacity:1}}
-.fx-paper .k{margin-top:8px;color:var(--mousse)}.fx-paper .t{font-weight:600;font-size:1rem}
+.fx-paper .k{margin-top:8px;color:var(--etiquette)}.fx-paper .t{font-weight:600;font-size:1rem}
 /* liste */
 .liste{grid-column:1/-1;padding:1rem max(1rem,calc(50vw - 620px))}
 .liste summary{min-height:3rem;display:flex;align-items:center;cursor:pointer;width:fit-content;font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}

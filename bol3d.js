@@ -25,7 +25,7 @@ const look=photoLook(R,S,{lite:LITE});
 // the light sand table shows the whole shadow: wider shadow area so it isn't cut, same softness
 for(const l of[look.key,look.sky])if(l){const c=l.shadow.camera,k=9.5/c.right;Object.assign(c,{left:-9.5,right:9.5,top:9.5,bottom:-9.5});c.updateProjectionMatrix();l.shadow.radius/=k}
 if(LITE&&look.sky)look.sky.castShadow=false; // phones: one shadow pass instead of two
-const ground=new THREE.Mesh(new THREE.CircleGeometry(30,64),new THREE.ShadowMaterial({color:0x020a06,opacity:.45}));ground.rotation.x=-Math.PI/2;ground.position.y=-.31;ground.receiveShadow=true;S.add(ground);
+const ground=new THREE.Mesh(new THREE.CircleGeometry(30,64),new THREE.ShadowMaterial({color:0x020a06,opacity:.24}));ground.rotation.x=-Math.PI/2;ground.position.y=-.31;ground.receiveShadow=true;S.add(ground);
 R.shadowMap.autoUpdate=false; // shadows are redrawn only when the food moves
 const world=new THREE.Group();S.add(world);
 const user=serve(new THREE.Group());world.add(user); // bases, toppings and sauce: a generous helping
