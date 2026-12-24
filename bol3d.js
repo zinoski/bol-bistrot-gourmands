@@ -52,8 +52,10 @@ async function simFood(n,v){
  if(tongs||isBase||(GRATED.has(n)&&v==='v'))try{const g=tongs?await loadPinces(n):isBase?await loadBase(n,v):await loadGrains(n,v),o=new THREE.Group(),sc=new THREE.Group();sc.matrixAutoUpdate=false;sc.add(g.object);o.add(sc);o.userData.sim={sc,grains:g,dur:g.duration};return o}
  catch(e){console.warn(n,e)}
  const o=photo(n);o.userData.ph.visible=true;return o}
+// dips without a pot of their own use the houmous one
+const POTS=new Set(['houmousbet','houmous','tzatziki','aubergine']),pot=n=>POTS.has(n)?n:'houmous';
 // the files a food needs, so they can be fetched before the tap
-const files=(c,n)=>n==='sans'?[]:c==='base'?baseFiles(n,(api.st().p.base||[]).length?'s':'c'):c==='dip'?[`models/${n}.json`]:PINCES[n]?pinceFiles(n):GRATED.has(n)?[grainFile(n,'v')]:[];
+const files=(c,n)=>n==='sans'?[]:c==='base'?baseFiles(n,(api.st().p.base||[]).length?'s':'c'):c==='dip'?[`models/${pot(n)}.json`]:PINCES[n]?pinceFiles(n):GRATED.has(n)?[grainFile(n,'v')]:[];
 const _m=new THREE.Matrix4(),_r=new THREE.Matrix4(),_k=new THREE.Matrix4(),_v=new THREE.Vector3();
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),sm=k=>k*k*(3-2*k);
 const easeB=k=>{const n=7.5625,d=2.75;if(k<1/d)return n*k*k;if(k<2/d)return n*(k-=1.5/d)*k+.75;if(k<2.5/d)return n*(k-=2.25/d)*k+.9375;return n*(k-=2.625/d)*k+.984375};
@@ -67,10 +69,10 @@ function fall(o,p){const u=o.userData;
  // undo the pile's slot transform, then turn the simulated slot to this one (the bowl is round)
  o.updateMatrix();_m.copy(o.matrix).invert();_r.makeRotationY(u.phi||0);
  // helping: bigger piles when there are few of them, so the bowl always looks full
- const g=u.gen;if(g){_k.makeScale(g[0],g[1],g[0]).setPosition(u.home.x*(1-g[0]),g[2]*(1-g[1]),u.home.z*(1-g[0]));_r.premultiply(_k)}
+ const g=u.gen;if(g){_k.makeScale(g[0],g[1],g[0]).setPosition(u.home.x*(1-g[0]),g[2]*(1-g[1]),u.home.z*(1-g[0]));if(g.length>3)_k.setPosition(g[3],g[4],g[5]);_r.premultiply(_k)}
  S_.sc.matrix.multiplyMatrices(_m,_r);S_.grains.set(p)}
 // dips: the 3D ramekin, its filling replaced by the photo
-async function dipPhoto(n){const r=(await glb(n)).clone();r.updateMatrixWorld(true);const box=new THREE.Box3();
+async function dipPhoto(n){const r=(await glb(pot(n))).clone();r.updateMatrixWorld(true);const box=new THREE.Box3();
  r.traverse(o=>{if(o.isMesh&&!/ramekin/i.test(o.material.name)){box.expandByObject(o);o.visible=false}});
  const p=photo(n);p.userData.ph.visible=true;const w=Math.max(box.max.x-box.min.x,box.max.z-box.min.z),sc=w/2.4;p.scale.set(sc,sc*.5,sc);
  p.position.set((box.min.x+box.max.x)/2,box.max.y-.16*sc,(box.min.z+box.max.z)/2);p.userData.s=sc;const g=new THREE.Group();g.add(r,p);g.userData.dip=1;g.userData.fill=p;return g}
@@ -81,6 +83,7 @@ const zf=r=>.55+Math.max(0,r-1.3)*.42;
 function place(o,x,z,y,s){o.userData.phi=(x||z)?Math.atan2(-z,x):0;o.position.set(x,y,z);if(Array.isArray(s))o.scale.set(...s);else o.scale.setScalar(s);o.userData.home=o.position.clone();return o}
 const baseSlots=n=>n>1?[[-1.05,0,1.55],[1.05,0,1.55]]:[[0,0,2.55]];
 const vegSlot=api.vegSlot;
+const SUPP_Y={v:.95,c:.85,avocat:.92};
 const DIP=LITE?[3.05,-.31,2.9]:[4.55,-.31,1.9];
 // the sauce lies on the food: side to side over the middle, like a spoon going back and forth, thick and thin, with a few drops
 function drizzle(color){
@@ -126,6 +129,8 @@ function syncUser(added){
  if(f){const b=st.p.base||[],v=b.length>1?'s':'c';b.forEach((id,i)=>{const s=baseSlots(b.length)[i];want['base:'+id+':'+v]={x:s[0],z:s[1],y:.95,s:[s[2]*.76,.6,s[2]*.76],v,gen:v==='c'?[1.1,1.12,.5]:null}});
   (st.p.veg||[]).forEach(id=>{const[x,z]=vegSlot(api.slot(id),f.q.veg),k={2:1.18,3:1.1}[f.q.veg];want['veg:'+id]={x,z,y:zf(1.85)+.25,s:.82,v:'v',gen:k?[k,k,1.1]:null}});
   (st.p.prot||[]).forEach(id=>want['prot:'+id]={x:0,z:0,y:1.05,s:1.05,v:'c',gen:[1.14,1.25,.6]});
+  // extras: small heaps on top of the rest. Their falls were recorded at a vegetable's place (1.7 from the centre) or in the middle
+  (st.p.supp||[]).forEach(id=>{const[x,z]=api.suppSpot(id),v=PINCES[id],k=id==='avocat'?.86:.62,h=Math.hypot(x,z),r=v==='v'?1.7*k/h:0;want['supp:'+id]={x,z,y:1.6,s:.6,v,gen:[k,k,0,x*(1-r),SUPP_Y[id]||SUPP_Y[v],z*(1-r)]}});
   (st.p.dip||[]).forEach(id=>want['dip:'+id]={x:DIP[0],z:DIP[2],y:DIP[1],s:1.1,out:1})}
  moved=true;if(added)bump=performance.now(); // the bowl answers the tap at once, even if the food is still loading
  for(const[k,p]of[...pending])if(!want[k]){pending.delete(k);p.o?.userData.sim?.grains?.dispose?.()}

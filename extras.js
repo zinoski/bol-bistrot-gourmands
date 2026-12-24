@@ -11,9 +11,9 @@ const D=[
  {img:'fx/plat-bol.webp',n:'Le bol composé',d:'Base, légumes, protéine, sauce et dip au choix. À partir de 750 DA.',cta:['Composer mon bol','#compose']},
  {img:'fx/gourmand/p-salade-poulet.webp',n:'Salade au poulet grillé',d:'Poulet grillé, laitue, tomates cerises, concombre, olives, cornichons, câpres et oignon rouge.'},
  {img:'fx/gourmand/p-salade-fruits.webp',n:'Salade aux fruits',d:'Fraises, orange, grenade, avocat, noix, tomates cerises et dés de fromage.'},
- {img:'fx/gourmand/p-assiette.webp',n:'Assiettes',d:'Aubergine gratinée, riz aux petits pois, légumes rôtis, houmous de betterave et citron.'},
- {img:'fx/gourmand/p-assiette-puree.webp',n:'Assiette purée et aubergine',d:'Purée, aubergine gratinée, brocoli et radis, avec une sauce crémeuse aux herbes.'},
- {img:'fx/gourmand/p-veloute.webp',n:'Veloutés',d:'Servis chauds avec leurs croûtons, selon les légumes de saison.'},
+ {img:'fx/gourmand/p-assiette.webp',n:'Saumon',d:'Avec aubergine gratinée, riz aux petits pois, légumes rôtis, houmous de betterave et citron.'},
+ {img:'fx/gourmand/p-assiette-puree.webp',n:'Émincé de poulet à la crème',d:'Avec purée, aubergine gratinée, brocoli et radis.'},
+ {img:'fx/gourmand/p-veloute.webp',n:'Velouté de courgette',d:'Servi chaud avec ses croûtons.'},
  {img:'fx/gourmand/p-veloute-graines.webp',n:'Velouté aux graines',d:'Servi chaud, avec des graines de courge et de tournesol.'},
  {img:'fx/gourmand/p-tartines.webp',n:'Tartines',d:'Pain complet garni, à prendre dans la vitrine.'},
  {img:'fx/gourmand/p-burgers.webp',n:'Mini burgers et feuilletés',d:'À manger seuls ou avec un bol.'}];
@@ -86,7 +86,7 @@ const pp=rc.querySelector('#fx-pp');let seen=new Set();
 const d=new Date(),dt=d.toLocaleDateString('fr-FR')+' '+d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
 function sync(){
  const done=panel.classList.contains('done');
- rc.classList.toggle('end',done||panel.dataset.step==='dip');
+ rc.classList.toggle('end',done||/^(dip|supp)$/.test(panel.dataset.step));
  const lis=[...panel.querySelectorAll('.ticket li')];
  let html=`<h4>BOL Bistrot Gourmand</h4><div class="c">Bir El Djir, ${dt}</div><hr>`;const now=new Set();
  if(!lis.length)html+=`<div class="th">Choisis ta formule</div>`;

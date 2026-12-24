@@ -9,10 +9,11 @@ import * as THREE from 'three';
 import {dew} from '../rendu/appetit.js';
 import {LITE,json,poses,texture as picture,thin,lowIndex,castThin} from '../rendu/leger.js';
 
-export const PINCES={oignon:'v',oignoncara:'v',haricotvert:'v',concombre:'v',champi:'v',poivron:'v',betterave:'v',carotterotie:'v',tomate:'v',olive:'v',mais:'v',poischiche:'v',haricotrouge:'v',pommeterre:'v',patatedouce:'v',choufleur:'v',brocoli:'v',fenouil:'v',auberginerotie:'v',courgette:'v',falafel:'c',viande:'c',pouletemiette:'c',poulet:'c',saumon:'c',oeuf:'c',feta:'c',thon:'c'};
+export const PINCES={oignon:'v',oignoncara:'v',haricotvert:'v',concombre:'v',champi:'v',poivron:'v',betterave:'v',carotterotie:'v',tomate:'v',olive:'v',mais:'v',poischiche:'v',haricotrouge:'v',pommeterre:'v',patatedouce:'v',choufleur:'v',brocoli:'v',fenouil:'v',auberginerotie:'v',courgette:'v',falafel:'c',viande:'c',pouletemiette:'c',poulet:'c',saumon:'c',oeuf:'c',feta:'c',thon:'c',avocat:'v'};
 const HERE=new URL('./',import.meta.url).href,tex={},bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
-// courgette rounds fall like the cucumber slices
-export const pinceFiles=k=>[HERE+(k==='courgette'?'concombre':k)+'_'+PINCES[k]+'.json',HERE+k+'.webp'];
+// courgette rounds and avocado slices are drawn here and fall like the cucumber slices
+const MADE={courgette:s=>round(s),avocat:s=>wedge(s)};
+export const pinceFiles=k=>[HERE+(MADE[k]?'concombre':k)+'_'+PINCES[k]+'.json',HERE+k+'.webp'];
 const texture=k=>tex[k]||(tex[k]=picture(HERE+k+'.webp').catch(e=>{delete tex[k];throw e}));
 
 // one arm of the tongs: a steel strip from the hinge (x=L) to a scalloped, cupped tip past the food (x<0); side = +1 / -1
@@ -51,12 +52,19 @@ function round(s){const R=.235+(s*7%5)*.012,H=.042+(s*3%4)*.005,ov=.9+(s*5%4)*.0
  for(let i=0;i<2;i++)for(let j=0;j<n;j++){const a=o+i*(n+1)+j,b=a+1,c=a+n+1;I.push(a,c,b,b,c,c+1)}
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(U,2));g.setIndex(new THREE.BufferAttribute(new Uint16Array(I),1));g.computeVertexNormals();return g}
 
+// a slice of ripe avocado: a crescent, thick in the middle. Texture: from the yellow heart (v=0) to the green edge (v=1)
+function wedge(s){const N=20,M=8,P=[],U=[],I=[],R=.3+(s*7%5)*.014,W=.125+(s*3%4)*.008,H=.07;
+ for(let i=0;i<=N;i++){const u=i/N,a=(u-.5)*2.5,e=Math.pow(Math.sin(Math.PI*(.04+.92*u)),.6);for(let j=0;j<=M;j++){const b=j/M*Math.PI*2,c=Math.cos(b),d=Math.sin(b),r=R+Math.sign(c)*Math.pow(Math.abs(c),.7)*W*e;P.push(Math.cos(a)*r-R*.75,Math.sign(d)*Math.pow(Math.abs(d),.6)*H*(.45+.55*e),Math.sin(a)*r);U.push(u,.5+.48*c)}}
+ const K=M+1;for(let i=0;i<N;i++)for(let j=0;j<M;j++){const a=i*K+j,b=a+K;I.push(a,a+1,b,b,a+1,b+1)}
+ for(const[i,f]of[[0,1],[N,0]]){const o=i*K;for(let j=1;j<M-1;j++)f?I.push(o,o+j+1,o+j):I.push(o,o+j,o+j+1)}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(U,2));g.setIndex(new THREE.BufferAttribute(new Uint16Array(I),1));g.computeVertexNormals();return g}
+
 // phones: small pieces are drawn with fewer triangles when the food has many (total), and every shadow with very few
 function lighten(im,total){const g=im.geometry;g.computeBoundingBox();const b=g.boundingBox,d=Math.cbrt((b.max.x-b.min.x)*(b.max.y-b.min.y)*(b.max.z-b.min.z));if(total>30000)thin(g,d*(g.index.count>6000?.055:FINE));castThin(im,lowIndex(g,d/3.2))}
 const FINE=.085;
 // per food: roughness, gloss of skin or dressing, colour strength, tint, relief read from the photo, light passing through
 const FEEL={tomate:[.24,.6,1.12,[1.08,.96,.92],.5,.07],olive:[.2,.8,1.12,[1.08,1.08,1],.15,.03],haricotrouge:[.42,.42,1.2,[1.08,.95,.92],.6,.015],mais:[.4,.3,1.12,[1.16,.94,.62],.6,.05],poischiche:[.52,.18,1.15,[1.08,1,.84],.8,.03],
- oignon:[.36,.3,1,[.98,.96,.96],.4,.09],concombre:[.28,.45,1.18,[1,1.05,.88],.4,.10],courgette:[.38,.3,1,[.93,.9,.84],.5,.04],saumon:[.42,.32,1.1,[1.05,.97,.9],1,.05],oeuf:[.42,.16,1.2,[1,.985,.93],.6,.06],feta:[.62,.12,1.15,[1,.975,.90],1.2,.06],poulet:[.5,.2,1.32,[1.05,.88,.68],1.6,.03],thon:[.44,.25,1.05,[1.05,1.02,.92],1.2,.05],
+ oignon:[.36,.3,1,[.98,.96,.96],.4,.09],concombre:[.28,.45,1.18,[1,1.05,.88],.4,.10],avocat:[.36,.35,1.1,[1,1,.95],.3,.07],courgette:[.38,.3,1,[.93,.9,.84],.5,.04],saumon:[.42,.32,1.1,[1.05,.97,.9],1,.05],oeuf:[.42,.16,1.2,[1,.985,.93],.6,.06],feta:[.62,.12,1.15,[1,.975,.90],1.2,.06],poulet:[.5,.2,1.32,[1.05,.88,.68],1.6,.03],thon:[.44,.25,1.05,[1.05,1.02,.92],1.2,.05],
  poivron:[.24,.6,1.3,[1.3,1.38,.8],.4,.08],betterave:[.28,.55,1.3,[1.75,1.05,1.45],.6,.05],carotterotie:[.3,.35,1.15,[1.15,1,.85],.7,.06],oignoncara:[.36,.5,1.2,[1.25,1.0,.85],.7,.2],haricotvert:[.28,.6,1.15,[.95,1.18,.72],.25,.07],pommeterre:[.4,.3,1.18,[1.1,1.02,.9],.7,.05],patatedouce:[.38,.28,1.15,[1.08,1,.9],.8,.06],choufleur:[.44,.22,1.12,[1.05,1.04,.96],1.5,.08],brocoli:[.42,.25,1.2,[.98,1.32,.75],1.1,.06],fenouil:[.28,.45,1.05,[1.04,1.06,.95],1.3,.12],auberginerotie:[.38,.4,1.1,[1,1,1],.8,.03],falafel:[.52,.18,1.15,[1.12,1.02,.9],1.4,.04],viande:[.52,.2,1.15,[1.15,1,.9],1.2,.03],pouletemiette:[.5,.18,1.12,[1.1,1.06,.92],1.2,.05],champi:[.6,.06,1.3,[.90,.855,.775],1.3,.06]};
 // rinsed just before serving: share of the surface carrying water droplets
 const DEW={tomate:.55,concombre:.5,poivron:.3,haricotvert:.4,olive:.4,oignon:.3,brocoli:.2,betterave:.3};
@@ -75,7 +83,7 @@ export async function loadPinces(key){
  const object=new THREE.Group(),slot=[],meshes=[];object.name='pinces-'+key;
  const total=d.meshes.reduce((t,m,s)=>t+m.i.length/8*shape.reduce((a,x)=>a+(x===s),0),0);
  d.meshes.forEach((m,s)=>{const ids=[];for(let i=0;i<n;i++)if(shape[i]===s)ids.push(i);if(!ids.length)return;
-  const g=key==='courgette'?round(s):new THREE.BufferGeometry();if(key!=='courgette'){const P=Float32Array.from(new Int16Array(bytes(m.p).buffer),v=>v/32767*d.unit);g.setAttribute('position',new THREE.BufferAttribute(P,3));g.setAttribute('normal',new THREE.BufferAttribute(new Int8Array(bytes(m.n).buffer),3,true));
+  const g=MADE[key]?MADE[key](s):new THREE.BufferGeometry();if(!MADE[key]){const P=Float32Array.from(new Int16Array(bytes(m.p).buffer),v=>v/32767*d.unit);g.setAttribute('position',new THREE.BufferAttribute(P,3));g.setAttribute('normal',new THREE.BufferAttribute(new Int8Array(bytes(m.n).buffer),3,true));
   g.setAttribute('uv',new THREE.BufferAttribute(Uint16Array.from(new Uint16Array(bytes(m.uv).buffer)),2,true));g.setIndex(new THREE.BufferAttribute(new Uint16Array(bytes(m.i).buffer),1))}
   const im=new THREE.InstancedMesh(g,mat,ids.length);im.frustumCulled=false;im.castShadow=im.receiveShadow=true;im.instanceMatrix.setUsage(THREE.DynamicDrawUsage);if(LITE)lighten(im,total);ids.forEach((i,k)=>slot[i]=[im,k]);meshes.push(im);object.add(im)});
  const tongs=d.cup?makeSpoon(d):makeTongs(d);object.add(tongs.g);

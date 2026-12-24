@@ -29,7 +29,7 @@
 @media(min-width:1180px){.fx-rcpt{display:block}body.fx-rc #panel .ticket{display:none}}
 .fx-cmp .fx-rcpt{opacity:1}
 /* dip and finished bowl: the ticket moves into the panel so nothing covers the bowl */
-.fx-cmp .fx-rcpt.end{opacity:0}@media(min-width:1180px){body.fx-rc #panel:is(.done,[data-step=dip]) .ticket{display:block}body.fx-rc #panel[data-step=dip] .ticket ul{display:none}}
+.fx-cmp .fx-rcpt.end{opacity:0}@media(min-width:1180px){body.fx-rc #panel:is(.done,[data-step=dip],[data-step=supp]) .ticket{display:block}body.fx-rc #panel:is([data-step=dip],[data-step=supp]) .ticket ul{display:none}}
 .fx-slot{height:14px;border-radius:8px;background:var(--mousse);position:relative;z-index:2}
 .fx-paper{max-height:calc(62vh - 92px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;margin:-8px 8px 0;background:var(--clair);color:var(--encre);font:1rem/1.35 var(--texte);padding:16px 12px;
  -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/12px 7px repeat-x,linear-gradient(#000 0 0) top/100% calc(100% - 7px) no-repeat;
